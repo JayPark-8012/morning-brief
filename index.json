@@ -7,12 +7,89 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 306,
+    "total_issues": 307,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-01",
+  "latest": "2026-12-02",
   "briefings": [
+    {
+      "date": "2026-12-02",
+      "weekday": "수",
+      "vol": 307,
+      "theme": "Chip Exports Record",
+      "tagline": "11월 수출 사상 최대, 반도체가 절반 넘었다",
+      "tldr_us": "S&P 7,404.20(+0.81%). 10년 금리 5.05%에도 AI·칩주 사흘째 반등.",
+      "tldr_kr": "코스피 5,284.58(+1.21%). 수출 1,216억$ 신기록, 장중 +3% 반납.",
+      "tldr_crypto": "BTC 약 $60,300(+2.3%). 6만 달러 회복, ETF 유출은 계속.",
+      "us_change": "+0.81",
+      "kr_change": "+1.21",
+      "crypto_change": "+2.31",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-02-morning.html",
+      "md_path": "2026-12-02-morning.md",
+      "created_at": "2026-12-02T07:00:00+09:00",
+      "macro": {
+        "us_10y": "5.05% (+13bp)",
+        "dxy": "약 104.6 (보합권)",
+        "wti": "$86.41 (+4.9%)",
+        "gold": "약 $3,630~3,655 (혼조)",
+        "usdkrw": "1,326.1원 (+1.3원)",
+        "vix": "19.26 (-2.7p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "11월 수출 1,216억$, 사상 최대",
+          "body": "작년의 두 배. 반도체 630억$로 비중이 처음 50%를 넘었어요. 코스피는 장중 +3.3%까지 갔다가 +1.21%(5,284.58)로 마감."
+        },
+        {
+          "title": "금리 5% 뚫어도 美 증시 사흘째 상승",
+          "body": "구인 770만 건 호조에 10년 금리 +13bp(5.05%). 그래도 AI·칩주 힘으로 나스닥 +1.31%, S&P +0.81%."
+        },
+        {
+          "title": "후티 사우디 공격에 유가 +4.9%",
+          "body": "리야드에 순항미사일, 호르무즈 유조선 기뢰 피격 주장. WTI $86.41로 반등, 사우디 우회 수출로까지 위협받아요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/2(수) 22:15",
+          "event": "美 ADP 민간 고용",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/3(목)",
+          "event": "젠슨 황 하원 공개 청문회 · 부동산원 주간 시세",
+          "importance": "info"
+        },
+        {
+          "date": "12/4(금) 22:30",
+          "event": "美 11월 고용보고서",
+          "importance": "warning",
+          "consensus": "+8만 명 안팎"
+        },
+        {
+          "date": "12/8(화)~9(수)",
+          "event": "美 FOMC 금리 결정 (0.25%p 인상 반영)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "고용 앞 박스권 유지",
+          "description": "청문회 무난 + 고용 예상 수준 → 코스피 5,150~5,400, S&P 7,300~7,500"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "금리·유가 부담 재확대",
+          "description": "고용 서프라이즈 + 유가 $90 돌파 → 코스피 5,100 아래, S&P 7,250 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-01",
       "weekday": "화",
