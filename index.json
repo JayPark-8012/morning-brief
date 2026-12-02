@@ -7,12 +7,94 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 307,
+    "total_issues": 308,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-02",
+  "latest": "2026-12-03",
   "briefings": [
+    {
+      "date": "2026-12-03",
+      "weekday": "목",
+      "vol": 308,
+      "theme": "Tech-to-Value Rotation",
+      "tagline": "칩주 팔고 다우 샀다, 美 증시 순환매",
+      "tldr_us": "S&P 7,401.26(-0.04%). 반도체 -2.6%에도 다우 7연승, 순환매.",
+      "tldr_kr": "코스피 5,348.86(+1.22%). 외국인 9,541억 순매수, 5거래일 연속 상승.",
+      "tldr_crypto": "BTC 약 $59,700(약 -1.0%). ETF 10일 연속 유출, 극단적 공포.",
+      "us_change": "-0.04",
+      "kr_change": "+1.22",
+      "crypto_change": "-1.00",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-03-morning.html",
+      "md_path": "2026-12-03-morning.md",
+      "created_at": "2026-12-03T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.07% (+2bp)",
+        "dxy": "약 104.8~105 (소폭 상승)",
+        "wti": "$86.99 (+0.7%)",
+        "gold": "약 $3,660 (+1% 안팎)",
+        "usdkrw": "1,326.2원 (+0.1원)",
+        "vix": "18.39 (-0.87p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "칩주 팔고 다우 샀다, 순환매",
+          "body": "반도체지수 -2.6%, 엔비디아 -3.2%로 나스닥 -0.45%. 대신 헬스케어·에너지가 오르며 다우는 7연승. 오늘 밤 젠슨 황 상원 공개 청문회가 분수령."
+        },
+        {
+          "title": "워런 버핏 96세로 별세",
+          "body": "CEO 퇴임 74일 만. 에이블 체제가 이미 자리 잡아 버크셔 주가는 1% 안팎 하락에 그쳤어요. 배당·자사주 정책 변화가 다음 관심사."
+        },
+        {
+          "title": "11월 물가 2.7%, 근원은 2.9%",
+          "body": "신선식품 급락으로 석 달 연속 둔화. 하지만 근원물가는 0.1%p 올라 한은의 금리 인하는 당분간 어렵다는 신호예요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/3(목)",
+          "event": "한국부동산원 주간 아파트 시세",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/4(금) 00:00",
+          "event": "젠슨 황 상원 은행위 공개 청문회",
+          "importance": "warning"
+        },
+        {
+          "date": "12/4(금) 22:30",
+          "event": "美 11월 고용보고서",
+          "importance": "warning",
+          "consensus": "민간 고용 +8.6만(로이터)"
+        },
+        {
+          "date": "12/8(화)~9(수)",
+          "event": "美 FOMC 금리 결정 (0.25%p 인상 확률 약 91%)",
+          "importance": "warning"
+        },
+        {
+          "date": "12/10(목)",
+          "event": "러트닉 상무장관 상원 청문회",
+          "importance": "info"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "순환매 속 박스권",
+          "description": "청문회 무난 + 고용 예상 수준 → 코스피 5,250~5,450, S&P 7,300~7,500"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "칩주 조정 확대",
+          "description": "청문회 새 악재 + 고용 과열 → 코스피 5,200 아래, S&P 7,250 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-02",
       "weekday": "수",
