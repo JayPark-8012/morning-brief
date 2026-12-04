@@ -7,12 +7,93 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 309,
+    "total_issues": 310,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-04",
+  "latest": "2026-12-05",
   "briefings": [
+    {
+      "date": "2026-12-05",
+      "weekday": "토",
+      "vol": 310,
+      "theme": "OpenAI Revenue Shock",
+      "tagline": "오픈AI 매출 쇼크에 AI주 급락, 코스피 5% 하락",
+      "tldr_us": "S&P 7,297.07(-1.47%). 오픈AI 매출 정체 보도에 AI주 급락, 나스닥 -2.37%.",
+      "tldr_kr": "코스피 5,241.55(-5.01%). 외국인 매도에 사이드카, 그래도 주간 +6.6%.",
+      "tldr_crypto": "BTC 약 $47,850(약 -10.8%). 2년 만에 5만 달러 붕괴, 공포지수 6.",
+      "us_change": "-1.47",
+      "kr_change": "-5.01",
+      "crypto_change": "-10.80",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-05-morning.html",
+      "md_path": "2026-12-05-morning.md",
+      "created_at": "2026-12-05T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.02% (-5bp)",
+        "dxy": "약 104.9 (-0.2%)",
+        "wti": "$83.15 (-1.4%)",
+        "gold": "약 $3,815 (+1.2%)",
+        "usdkrw": "1,322.7원 (+1.4원)",
+        "vix": "21.67 (+17.4%)"
+      },
+      "telegram_top3": [
+        {
+          "title": "오픈AI 쇼크에 AI주 급락",
+          "body": "오픈AI 연간 환산 매출이 목표보다 20% 가까이 낮다는 보도에 나스닥 -2.37%, 엔비디아 약 -7.8%. 코스피도 -5.01%로 사이드카, 삼성·하이닉스 -6%대."
+        },
+        {
+          "title": "美 일자리 6천 개 깜짝 감소",
+          "body": "11월 고용 -6천(예상 +9만), 실업률 4.0%. 10년 금리 5.02%로 하락했지만 다음 주 0.25%p 인상 확률은 94% 이상 유지."
+        },
+        {
+          "title": "비트코인 5만 달러 붕괴",
+          "body": "2024년 8월 이후 처음 5만 달러 아래, 장중 약 $47,400. 현물 ETF 하루 7.2억 달러 유출, 공포·탐욕지수 6으로 22일째 극단적 공포."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/8(화)~12/9(수)",
+          "event": "호주·캐나다 중앙은행 금리 결정",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/10(목) 04:00",
+          "event": "美 FOMC 금리 결정 (0.25%p 인상 확률 94%+)",
+          "importance": "warning"
+        },
+        {
+          "date": "12/10(목) 22:30",
+          "event": "美 11월 소비자물가(CPI)",
+          "importance": "warning"
+        },
+        {
+          "date": "12/10(목)",
+          "event": "韓 선물·옵션 동시 만기 · 부동산원 주간 시세",
+          "importance": "info"
+        },
+        {
+          "date": "12/11(금)",
+          "event": "코스피200 정기 변경",
+          "importance": "secondary"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "인상 소화 후 저가 반발",
+          "description": "0.25%p 인상 + 추가 인상 신호 약화 → 코스피 5,100~5,500, S&P 7,200~7,450"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "AI 의심 확산·매파 연준",
+          "description": "AI 악재 추가 + 내년 인상 전망 유지 → 코스피 5,000 하회, BTC 4.5만 달러 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-04",
       "weekday": "금",
