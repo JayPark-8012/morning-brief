@@ -7,12 +7,94 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 312,
+    "total_issues": 313,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-09",
+  "latest": "2026-12-10",
   "briefings": [
+    {
+      "date": "2026-12-10",
+      "weekday": "목",
+      "vol": 313,
+      "theme": "Hawkish Hike Shrugged",
+      "tagline": "연준 두 번째 인상에도 월가는 제자리 마감",
+      "tldr_us": "S&P 약 7,258(+0.01%). 연준 0.25%p 인상 후 장중 -1.4% 낙폭 만회.",
+      "tldr_kr": "코스피 5,260.88(-1.27%). FOMC 경계감에 외국인 약 1조 매도.",
+      "tldr_crypto": "BTC 약 $50,000(약 +5%). 금리 결정 직후 5만 달러 공방.",
+      "us_change": "+0.01",
+      "kr_change": "-1.27",
+      "crypto_change": "+5.00",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-10-morning.html",
+      "md_path": "2026-12-10-morning.md",
+      "created_at": "2026-12-10T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.97% (-4bp)",
+        "dxy": "약 104.6 (보합)",
+        "wti": "약 $82.2 (보합)",
+        "gold": "약 $3,800 (+0.6%)",
+        "usdkrw": "1,319.9원 (-0.3원)",
+        "vix": "약 21.6 (보합)"
+      },
+      "telegram_top3": [
+        {
+          "title": "연준 0.25%p 인상, 내년 2~3회 더",
+          "body": "기준금리 4.00~4.25%, 12대 0 만장일치. 점도표는 2027년 추가 인상 2~3회. 그래도 S&P는 장중 -1.4%를 만회해 보합 마감."
+        },
+        {
+          "title": "브로드컴 AI 칩 매출 245% 급증",
+          "body": "분기 AI 매출 223억 달러, 다음 분기 전망 387억 달러로 예상 상회. 시간외 약 +2.9%. AI 투자 둔화 우려에 반박 데이터."
+        },
+        {
+          "title": "삼성, 19조에 美 냉각업체 인수",
+          "body": "데이터센터 냉각 설비업체 모덱서스를 144억 6천만 달러에 인수. 하만의 약 1.8배, 삼성 역대 최대 M&A."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/10(목)",
+          "event": "선물옵션 동시만기·부동산원 주간 시세",
+          "importance": "info"
+        },
+        {
+          "date": "12/10(목) 22:30",
+          "event": "美 11월 소비자물가(CPI)",
+          "importance": "warning",
+          "consensus": "전년비 3.6~3.7%, 근원 2.9%"
+        },
+        {
+          "date": "12/12(토) 새벽",
+          "event": "美 임시예산 만료 (현지 12/11), 셧다운 여부",
+          "importance": "warning"
+        },
+        {
+          "date": "다음 주(예상)",
+          "event": "트럼프·시진핑 회동 거론 (일정 미확정)",
+          "importance": "info"
+        },
+        {
+          "date": "1/10(일)",
+          "event": "미·중 관세 휴전 만료",
+          "importance": "secondary"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "물가 진정에 안도 반등",
+          "description": "CPI 근원 +0.2% 이하 + 브로드컴 효과 → 코스피 5,250~5,450, S&P 7,250~7,400"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "물가 상회에 재하락",
+          "description": "근원 +0.3% 이상 → 내년 3회 인상 우려 → 코스피 5,150 하회, BTC 4만 달러대 후반"
+        }
+      }
+    },
     {
       "date": "2026-12-09",
       "weekday": "수",
