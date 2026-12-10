@@ -7,12 +7,93 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 313,
+    "total_issues": 314,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-10",
+  "latest": "2026-12-11",
   "briefings": [
+    {
+      "date": "2026-12-11",
+      "weekday": "금",
+      "vol": 314,
+      "theme": "Sticky CPI Selloff",
+      "tagline": "물가 재확인에 추가 인상 공포, 뉴욕증시 3% 급락",
+      "tldr_us": "S&P 7,046.57(-2.91%). CPI 3.7%에 추가 인상 우려, 종목 95% 하락.",
+      "tldr_kr": "코스피 5,351.09(+1.71%). 반도체 반등했지만 뉴욕 급락 전 숫자.",
+      "tldr_crypto": "BTC 약 $47,700(약 -5%). 4만 8천 달러 다시 붕괴.",
+      "us_change": "-2.91",
+      "kr_change": "+1.71",
+      "crypto_change": "-5.00",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-11-morning.html",
+      "md_path": "2026-12-11-morning.md",
+      "created_at": "2026-12-11T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.93% (-1bp)",
+        "dxy": "약 105.4 (+0.8~1%)",
+        "wti": "약 $81.4 (-0.7%)",
+        "gold": "약 $3,700 (-3.9%)",
+        "usdkrw": "1,321.2원 (+1.3원)",
+        "vix": "26.23 (+5.5p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "美 증시 3% 급락, VIX 26",
+          "body": "11월 CPI 3.7%가 '내년 추가 인상' 전망을 굳혔어요. S&P -2.9%로 고점 대비 -9.9%, 조정 문턱. 달러 21개월 최고, 금 -3.9%."
+        },
+        {
+          "title": "젠슨 황 사과, 엔비디아 판매방식 손질",
+          "body": "하원 청문회에서 보안 판단 실수 사과, 칩 중국 유출 인정. 해외 AI 서버는 소유권 유지·고객 공개 방식으로 전환. 주가 장중 -4.9%."
+        },
+        {
+          "title": "고가 주담대 은행 자본 부담 3~4배",
+          "body": "11월 가계대출 5.8조 증가, 누적 48.3조로 작년 연간 추월. 고위험 주담대 위험가중치 3배, 25억 초과·LTV 40% 초과는 4배."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/12(토) 새벽",
+          "event": "美 임시예산 만료·상원 표결 (현지 12/11)",
+          "importance": "warning"
+        },
+        {
+          "date": "12/15(화) 22:30",
+          "event": "美 11월 생산자물가(PPI)",
+          "importance": "info"
+        },
+        {
+          "date": "12/16(수) 22:30",
+          "event": "美 11월 소매판매",
+          "importance": "info"
+        },
+        {
+          "date": "12/18(금)",
+          "event": "일본은행 금리 결정 (ECB·BOE도 같은 주)",
+          "importance": "warning"
+        },
+        {
+          "date": "1/10(일)",
+          "event": "미·중 관세 휴전 만료",
+          "importance": "secondary"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "충격 흡수 후 박스권",
+          "description": "셧다운 회피 + 이란 협상 진전 → 코스피 5,200~5,350, S&P 7,000선 지지"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "조정장 공식 진입",
+          "description": "S&P 고점 대비 -10% 돌파 + 셧다운 → 코스피 5,150 하회, BTC 4만 5천 달러 시험"
+        }
+      }
+    },
     {
       "date": "2026-12-10",
       "weekday": "목",
