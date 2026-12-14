@@ -7,12 +7,95 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 315,
+    "total_issues": 316,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-12",
+  "latest": "2026-12-15",
   "briefings": [
+    {
+      "date": "2026-12-15",
+      "weekday": "화",
+      "vol": 316,
+      "theme": "Oracle AI Test",
+      "tagline": "AI 투자 의구심에 뉴욕 1% 하락, 오라클은 시간외 반등",
+      "tldr_us": "S&P 6,984.58(-1.15%). AI 투자 의구심에 7,000 하회.",
+      "tldr_kr": "코스피 5,131.24(+1.32%). 반발 매수, 외국인은 매도.",
+      "tldr_crypto": "BTC 약 $46,500(약 -3%). 4만 7천 달러 재이탈.",
+      "us_change": "-1.15",
+      "kr_change": "+1.32",
+      "crypto_change": "-2.97",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-15-morning.html",
+      "md_path": "2026-12-15-morning.md",
+      "created_at": "2026-12-15T07:00:00+09:00",
+      "macro": {
+        "us_10y": "4.86% (-3bp)",
+        "dxy": "약 105.5 (보합)",
+        "wti": "$77.52 (+0.4%)",
+        "gold": "약 $3,680 (-1.5%)",
+        "usdkrw": "1,322.3원 (-5.4원)",
+        "vix": "약 23.5"
+      },
+      "telegram_top3": [
+        {
+          "title": "오라클 실적, AI 돈줄 시험대",
+          "body": "매출 +38%·클라우드 +80%로 예상 상회, 시간외 +4%. 다만 분기 투자 308억 달러, 현금흐름 -244억 달러로 빚 부담 의구심은 남았어요."
+        },
+        {
+          "title": "뉴욕 1% 하락, S&P 7,000 하회",
+          "body": "AI 투자 자금 우려에 오후 들어 급반락. S&P 6,984.58(-1.15%), 다우 -494p. 10년물은 4.86%로 내렸어요."
+        },
+        {
+          "title": "코스피 반발 매수, 5,131 회복",
+          "body": "급락 하루 만에 +1.32%, 코스닥 +3.71%. 기관 4,186억 매수, 외국인은 9,652억 매도 지속."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/15(화) 22:30",
+          "event": "美 11월 생산자물가(PPI)",
+          "importance": "warning",
+          "consensus": "헤드라인 -0.2%, 근원 +0.2%"
+        },
+        {
+          "date": "12/16(수) 22:30",
+          "event": "美 11월 소매판매",
+          "importance": "info",
+          "consensus": "보합"
+        },
+        {
+          "date": "12/17(목)",
+          "event": "ECB·영란은행 금리 결정 (인상 전망)",
+          "importance": "info"
+        },
+        {
+          "date": "12/18(금) 06:00",
+          "event": "마이크론 실적 발표",
+          "importance": "warning"
+        },
+        {
+          "date": "12/18(금)",
+          "event": "일본은행 금리 결정 (1.50% 인상 전망)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "불안 속 박스권",
+          "description": "물가 안정 + 마이크론 호실적 → S&P 6,900~7,150, 코스피 5,000~5,300"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "일본발 2차 흔들림",
+          "description": "물가 상회 + 일본은행 인상에 엔화 급변 → S&P 6,800 하회, 코스피 5,000 재이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-12",
       "weekday": "토",
