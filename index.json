@@ -7,12 +7,94 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 316,
+    "total_issues": 317,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-15",
+  "latest": "2026-12-16",
   "briefings": [
+    {
+      "date": "2026-12-16",
+      "weekday": "수",
+      "vol": 317,
+      "theme": "Core PPI Dow Wipeout",
+      "tagline": "뜨거운 근원 물가에 다우 올해 상승분 반납",
+      "tldr_us": "S&P 6,893.46(-1.30%). 근원 PPI에 전 업종 하락.",
+      "tldr_kr": "코스피 5,010.04(-2.36%). 외국인 2.8조 매도.",
+      "tldr_crypto": "BTC 약 $45,000(약 -4%). 3년 만의 저점권.",
+      "us_change": "-1.30",
+      "kr_change": "-2.36",
+      "crypto_change": "-4.30",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-16-morning.html",
+      "md_path": "2026-12-16-morning.md",
+      "created_at": "2026-12-16T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.84% (약 -1bp)",
+        "dxy": "약 106.0 (+0.1)",
+        "wti": "$76.08 (-1.9%)",
+        "gold": "약 $3,690 (약 +0.6%)",
+        "usdkrw": "1,344.4원 (+22.1원)",
+        "vix": "약 24.9"
+      },
+      "telegram_top3": [
+        {
+          "title": "근원 PPI에 다우 올해 상승분 반납",
+          "body": "근원 생산자물가 +0.4%로 예상의 2배. 1월 추가 인상 우려에 다우 -786p(47,714), S&P 6,893.46(-1.30%). 11개 업종 모두 하락."
+        },
+        {
+          "title": "외국인 2.8조 투매, 코스피 5,010",
+          "body": "코스피 -2.36%, 장중 4,899까지 밀렸다 5,000선 회복. 원·달러는 22.1원 급등한 1,344.4원. 코스닥은 +0.86%로 선방."
+        },
+        {
+          "title": "엔비디아, 中 수출용 칩도 출하 중단",
+          "body": "규제 맞춤형 중국용 AI 칩 4종 출하 중단(로이터). 주가 약 -3.6%로 10월 고점 대비 반토막. 17일 상무장관 청문회 주목."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/16(수) 22:30",
+          "event": "美 11월 소매판매",
+          "importance": "info"
+        },
+        {
+          "date": "12/17(목)",
+          "event": "美 러트닉 상무장관 상원 청문회 (칩 수출 통제)",
+          "importance": "info"
+        },
+        {
+          "date": "12/17(목) 밤",
+          "event": "ECB·영란은행 금리 결정",
+          "importance": "info"
+        },
+        {
+          "date": "12/18(금) 06:00",
+          "event": "마이크론 실적 발표",
+          "importance": "warning",
+          "consensus": "매출 약 618억 달러"
+        },
+        {
+          "date": "12/18(금)",
+          "event": "일본은행 금리 결정 (1.50% 인상 전망)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "불안한 바닥 다지기",
+          "description": "소매판매 둔화 + 마이크론 호실적 → S&P 6,800~7,000, 코스피 4,900~5,150"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "조정 심화",
+          "description": "마이크론 실망 + 일본은행 인상에 엔화 급변 → S&P 6,700 하회, 코스피 4,900 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-15",
       "weekday": "화",
