@@ -7,12 +7,99 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 318,
+    "total_issues": 319,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-17",
+  "latest": "2026-12-18",
   "briefings": [
+    {
+      "date": "2026-12-18",
+      "weekday": "금",
+      "vol": 319,
+      "theme": "Nvidia Relief Rally",
+      "tagline": "엔비디아 두 자릿수 급등, S&P 하루 3.2% 반등",
+      "tldr_us": "S&P 7,196.60(+3.19%). 반도체 주도 급반등.",
+      "tldr_kr": "코스피 5,153.66(+2.26%). 외국인 10일째 매도.",
+      "tldr_crypto": "BTC 약 $45,600(약 +4%). ETF 유출에도 반등.",
+      "us_change": "+3.19",
+      "kr_change": "+2.26",
+      "crypto_change": "+4.00",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-18-morning.html",
+      "md_path": "2026-12-18-morning.md",
+      "created_at": "2026-12-18T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.95% (약 +5~8bp)",
+        "dxy": "약 106.3 (약 -0.2%)",
+        "wti": "약 $80 (약 +2%)",
+        "gold": "약 $3,690 (약 +1%)",
+        "usdkrw": "1,344.8원 (-5.2원)",
+        "vix": "약 21.6 (약 -2.2p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "엔비디아 급등, S&P +3.2%",
+          "body": "러트닉 청문회로 엔비디아 규제 최악 시나리오가 물러나며 10%대 급등. 나스닥 +4.1%, 다우 +1,057p. 10년물은 4.9%대로 이틀째 상승."
+        },
+        {
+          "title": "마이크론 호실적에도 시간외 약세",
+          "body": "매출 636억 달러(+366%)로 예상 상회, 다음 분기 680억 달러 전망. 정규장 +7.6% 선반영 탓에 시간외 4~5% 하락."
+        },
+        {
+          "title": "외국인 매도에도 코스피 5,150 회복",
+          "body": "삼성전자 +2.9%, SK하이닉스 +4.1%. 기관 8,370억 순매수가 지수 견인, 외국인 매도는 약 4,800억으로 축소. 원·달러 1,344.8원."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/18(금)",
+          "event": "일본은행 금리 결정 (1.50% 인상 전망)",
+          "importance": "warning",
+          "consensus": "1.25→1.50%"
+        },
+        {
+          "date": "12/18(금)",
+          "event": "美 분기 선물·옵션 동시 만기",
+          "importance": "info"
+        },
+        {
+          "date": "12/22(화)",
+          "event": "美 컨퍼런스보드 소비자신뢰지수",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/23(수) 22:30",
+          "event": "美 3분기 GDP 확정치 + 11월 PCE 물가",
+          "importance": "warning"
+        },
+        {
+          "date": "12/25(금)",
+          "event": "성탄절 한·미 증시 휴장",
+          "importance": "info"
+        },
+        {
+          "date": "다음 주",
+          "event": "2027년 경제정책방향 발표",
+          "importance": "info"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "반도체 주도 연말 반등",
+          "description": "일본은행 무난한 인상 + 10년물 5% 아래 → S&P 7,100~7,300, 코스피 5,050~5,300"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "급등 후 되돌림",
+          "description": "마이크론 약세 확산 또는 10년물 5% 돌파 → S&P 7,000 하회, 코스피 5,000 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "weekday": "목",
