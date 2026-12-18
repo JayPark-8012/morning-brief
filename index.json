@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 319,
+    "total_issues": 320,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-18",
+  "latest": "2026-12-19",
   "briefings": [
+    {
+      "date": "2026-12-19",
+      "weekday": "토",
+      "vol": 320,
+      "theme": "Three-Day Rebound Week",
+      "tagline": "사흘 반등에 S&P 주간 +3.3%, 조정권 탈출",
+      "tldr_us": "S&P 7,301.33(+1.46%). 주간 +3.3%.",
+      "tldr_kr": "코스피 5,150.48(-0.06%). 주간 +1.7%.",
+      "tldr_crypto": "BTC 약 $45,500(보합). 4만 5천 달러대 횡보.",
+      "us_change": "+1.46",
+      "kr_change": "-0.06",
+      "crypto_change": "0.00",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-19-morning.html",
+      "md_path": "2026-12-19-morning.md",
+      "created_at": "2026-12-19T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.98% (약 -1bp)",
+        "dxy": "약 106.0 (약 -0.1%)",
+        "wti": "약 $81 (약 -0.7%)",
+        "gold": "약 $3,670 (하락)",
+        "usdkrw": "1,338.1원 (-6.7원)",
+        "vix": "약 17.4 (약 -3p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "S&P 주간 +3.3%, 사흘 연속 반등",
+          "body": "화요일 6,893까지 밀렸던 S&P가 7,301로 마감. 나스닥은 사흘 +7.7%로 1년 8개월 만의 최대. 마이크론 -6.2%에도 11개 업종 모두 상승."
+        },
+        {
+          "title": "일본은행 1.5%, 31년 만의 최고",
+          "body": "7대 2로 0.25%p 인상. 예상된 인상이라 엔화는 하루 만에 원위치, 달러당 161엔대. 일본 정부 시장 개입 여부가 아시아 환율 변수."
+        },
+        {
+          "title": "엔비디아, GPU 임대 수익 공유 제안",
+          "body": "서버 소유권은 유지, 시간당 첫 5달러는 엔비디아 몫. 확정되면 클라우드 GPU 단가 하락이 더뎌질 수 있어요. 아직 협상 단계."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/21(월)",
+          "event": "일본은행 1.5% 금리 적용 시작",
+          "importance": "info"
+        },
+        {
+          "date": "12/23(수) 00:00",
+          "event": "美 컨퍼런스보드 소비자신뢰지수",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/23(수) 22:30",
+          "event": "美 3분기 GDP 확정치 + 11월 PCE 물가",
+          "importance": "warning"
+        },
+        {
+          "date": "12/24(목)",
+          "event": "美 증시 조기 폐장 (25일 03:00 KST)",
+          "importance": "info"
+        },
+        {
+          "date": "12/25(금)",
+          "event": "성탄절 한·미 증시 휴장",
+          "importance": "info"
+        },
+        {
+          "date": "다음 주",
+          "event": "2027년 경제정책방향 발표",
+          "importance": "info"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "산타 랠리 이어짐",
+          "description": "물가 지표 무난 + 10년물 5% 아래 → S&P 7,250~7,450, 코스피 5,100~5,350"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "금리 5% 돌파 되돌림",
+          "description": "물가 예상 상회로 10년물 5% 돌파 → S&P 7,100 하회, 코스피 5,000 재시험"
+        }
+      }
+    },
     {
       "date": "2026-12-18",
       "weekday": "금",
