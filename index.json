@@ -7,12 +7,99 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 320,
+    "total_issues": 321,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-19",
+  "latest": "2026-12-21",
   "briefings": [
+    {
+      "date": "2026-12-21",
+      "weekday": "월",
+      "vol": 321,
+      "theme": "Christmas Week PCE Test",
+      "tagline": "성탄 주간 개막, 수요일 PCE가 산타 랠리 가른다",
+      "tldr_us": "S&P 7,301.33(+1.46%, 12/18). 이번 주 PCE 시험대.",
+      "tldr_kr": "코스피 5,150.48(-0.06%). 오늘 12월 1~20일 수출.",
+      "tldr_crypto": "BTC 약 $46,700(-0.2%). 4만 7천 달러 문턱 공방.",
+      "us_change": "+1.46",
+      "kr_change": "-0.06",
+      "crypto_change": "-0.2",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-21-morning.html",
+      "md_path": "2026-12-21-morning.md",
+      "created_at": "2026-12-21T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 4.98% (주간 +10bp)",
+        "dxy": "약 106 (8주 연속 강세 시도)",
+        "wti": "약 $81 (보합권)",
+        "gold": "약 $3,660 (약 -1%)",
+        "usdkrw": "1,338.1원 (-6.7원)",
+        "vix": "약 17.4"
+      },
+      "telegram_top3": [
+        {
+          "title": "수요일 PCE가 산타 랠리 가른다",
+          "body": "근원 PCE 예상 전년 대비 3.3%. 시장은 내년 연준 인상 약 2회 반영 중. 예상 상회 시 10년물 5% 돌파 위험. 美 증시는 목 조기 폐장, 금 휴장."
+        },
+        {
+          "title": "美中 휴전 연장 추진, 시한 1/10",
+          "body": "중국 상무부가 연장 협의를 공식 확인. 트럼프 12/10 연장 방침에 화답. 다만 구체 조건은 아직 없음. 1~11월 양국 교역은 8.6% 증가."
+        },
+        {
+          "title": "D램 매출 5배 육박, 가격이 만든 호황",
+          "body": "3분기 세계 D램 매출 +369%로 사상 최대지만 출하량은 4% 남짓 증가. 가격 주도 호황이라 메모리 가격이 반도체주 핵심 변수."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/21(월)",
+          "event": "12월 1~20일 수출 (관세청)",
+          "importance": "info"
+        },
+        {
+          "date": "12/23(수) 00:00",
+          "event": "美 컨퍼런스보드 소비자신뢰지수",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/23(수) 22:30",
+          "event": "美 11월 PCE 물가 + 3분기 GDP 수정치",
+          "importance": "warning",
+          "consensus": "근원 PCE 전년 대비 +3.3%"
+        },
+        {
+          "date": "12/24(목)",
+          "event": "美 증시 조기 폐장 (25일 03:00 KST)",
+          "importance": "info"
+        },
+        {
+          "date": "12/25(금)",
+          "event": "성탄절 한·미 증시 휴장",
+          "importance": "info"
+        },
+        {
+          "date": "1/10(일)",
+          "event": "美中 무역휴전 시한",
+          "importance": "secondary"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "연말 강보합 마무리",
+          "description": "근원 PCE 3.3% 이하 + 10년물 5% 아래 → S&P 7,300~7,450, 코스피 5,150~5,300"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "금리 5% 돌파 흔들림",
+          "description": "근원 PCE 3.4% 이상 → 10년물 5% 돌파, S&P 7,150 하회, 코스피 5,050 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-19",
       "weekday": "토",
