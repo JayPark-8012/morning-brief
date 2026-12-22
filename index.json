@@ -7,12 +7,94 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 322,
+    "total_issues": 323,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-22",
+  "latest": "2026-12-23",
   "briefings": [
+    {
+      "date": "2026-12-23",
+      "weekday": "수",
+      "vol": 323,
+      "theme": "Chip Bill Selloff",
+      "tagline": "美 반도체 수출통제법 통과에 코스피 2% 급락",
+      "tldr_us": "S&P 7,318.07(-0.42%). 칩주 급락에 4연승 끝.",
+      "tldr_kr": "코스피 5,173.41(-2.21%). 삼성·하이닉스 동반 급락.",
+      "tldr_crypto": "BTC 약 $45,300(약 +0.4%). 4만 5천 달러 공방.",
+      "us_change": "-0.42",
+      "kr_change": "-2.21",
+      "crypto_change": "+0.4",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-23-morning.html",
+      "md_path": "2026-12-23-morning.md",
+      "created_at": "2026-12-23T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.02% (5% 위 유지)",
+        "dxy": "약 106.0 (소폭 약세)",
+        "wti": "$84.39 (+3.3%)",
+        "gold": "약 $3,600 (-0.7%)",
+        "usdkrw": "1,339.3원 (+6.9원)",
+        "vix": "17.30 (+0.30)"
+      },
+      "telegram_top3": [
+        {
+          "title": "美 칩 수출통제법 331대0 통과",
+          "body": "블랙웰·H200까지 중국 수출 규제, 트럼프 서명만 남아. 엔비디아 장중 -4~5%, 中은 보복 예고. 1/10 무역휴전 시한이 1차 분수령."
+        },
+        {
+          "title": "코스피 2.2% 급락, 5,173",
+          "body": "외국인 1.1조 순매도로 13거래일 연속 '팔자'. 삼성전자 -3.6%, SK하이닉스 -5.2%. 개인이 1조 원 받아냈어요."
+        },
+        {
+          "title": "정부, 내년 성장률 3.9% 제시",
+          "body": "6년 만의 최고 전망. 취업자 22만 명 증가, 물가 2.4%. 일자리·서민금융·주거에 50조 원 투입."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/23(수)",
+          "event": "삼성전자 반도체 부문 글로벌 전략회의",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/23(수) 22:30",
+          "event": "美 11월 PCE + 3분기 GDP 확정치 + 내구재",
+          "importance": "warning",
+          "consensus": "근원 PCE 전월 +0.2%·전년 3.3%, GDP 4.3%"
+        },
+        {
+          "date": "12/24(목)",
+          "event": "美 실업수당 청구 + 증시 조기 폐장",
+          "importance": "info"
+        },
+        {
+          "date": "12/25(금)",
+          "event": "성탄절 한·미 휴장 + BTC 옵션 대규모 만기",
+          "importance": "info"
+        },
+        {
+          "date": "1/10(일)",
+          "event": "美中 무역휴전 시한 (칩 규제법 서명 변수)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 55,
+          "title": "PCE 부합에 낙폭 일부 회복",
+          "description": "근원 PCE 3.3% 이하 + 서명 지연 → S&P 7,280~7,400, 코스피 5,120~5,280"
+        },
+        "risk": {
+          "probability": 45,
+          "title": "물가·보복 겹친 2차 하락",
+          "description": "근원 PCE 3.4%+ 또는 中 희토류 보복 → S&P 7,200 하회, 코스피 5,050 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "weekday": "화",
