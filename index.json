@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 324,
+    "total_issues": 325,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-24",
+  "latest": "2026-12-25",
   "briefings": [
+    {
+      "date": "2026-12-25",
+      "weekday": "금",
+      "vol": 325,
+      "theme": "Truce Santa Rally Week",
+      "tagline": "미중 휴전 6개월 연장, 산타랠리로 한 주 마무리",
+      "tldr_us": "S&P 7,431.10(+0.71%). 휴전 연장에 주간 +1.8%.",
+      "tldr_kr": "코스피 5,246.43(+0.44%). 기관 1.5조 매수, 주간 +1.9%.",
+      "tldr_crypto": "BTC 약 $48,500(약 +3%). 오늘 옵션 만기 앞 5만 문턱.",
+      "us_change": "+0.71",
+      "kr_change": "+0.44",
+      "crypto_change": "+3.0",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-25-morning.html",
+      "md_path": "2026-12-25-morning.md",
+      "created_at": "2026-12-25T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.03% (보합)",
+        "dxy": "약 106.25 (-0.1%)",
+        "wti": "$80.77 (-0.6%)",
+        "gold": "약 $3,650 (+0.7%)",
+        "usdkrw": "1,335.4원 (-3.5원)",
+        "vix": "약 14.8 (-5%)"
+      },
+      "telegram_top3": [
+        {
+          "title": "미중 무역휴전 6개월 연장",
+          "body": "1/10 시한이 7/10까지 밀렸어요. 관세는 그대로, 희토류 공급은 유지. S&P 11개 업종 모두 올라 주간 +1.8%, 다우 50,538."
+        },
+        {
+          "title": "트럼프 \"칩 수출통제법 서명\"",
+          "body": "만장일치 통과 법안에 서명 예고. 휴전 연장은 수출통제를 덮지 않아요. 중국 보복 카드가 반도체주의 다음 변수예요."
+        },
+        {
+          "title": "SK하이닉스, AI 펀드 13.4조 출자",
+          "body": "내년 외부 AI·반도체 펀드에 최대 100억 달러. 미국 AI 법인 약정까지 합치면 AI 투자 약정 최대 200억 달러."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/25(금) 17:00",
+          "event": "BTC 옵션 약 90억~100억 달러 만기",
+          "importance": "info"
+        },
+        {
+          "date": "12/28(월)",
+          "event": "한·미 증시 거래 재개 (산타랠리 기간)",
+          "importance": "secondary"
+        },
+        {
+          "date": "12/30(수)",
+          "event": "한국 증시 폐장일 + 美 FOMC 회의록 예상",
+          "importance": "warning"
+        },
+        {
+          "date": "1/1(금)",
+          "event": "韓 12월 수출입 동향 + 새 세법 시행",
+          "importance": "info"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        },
+        {
+          "date": "1/13(수) 22:30",
+          "event": "美 12월 소비자물가(CPI)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "산타랠리 연말까지",
+          "description": "중국 보복 제한 + 유가 안정 → S&P 7,400~7,550, 코스피 5,200~5,350"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "칩법 서명 후 보복 충격",
+          "description": "중국 소재 수출 제한 또는 10년물 5.1% 돌파 → S&P 7,300·코스피 5,150 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-24",
       "weekday": "목",
