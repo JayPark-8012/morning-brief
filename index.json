@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 325,
+    "total_issues": 326,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "briefings": [
+    {
+      "date": "2026-12-26",
+      "weekday": "토",
+      "vol": 326,
+      "theme": "Chip Paradox Year End",
+      "tagline": "반도체 실적은 뜨겁고 주가는 차가운 연말",
+      "tldr_us": "S&P 7,430.93(+0.71%). 성탄 휴장, 주간 +1.8%.",
+      "tldr_kr": "코스피 5,246.43(+0.44%). 성탄 휴장, 주간 +1.9%.",
+      "tldr_crypto": "BTC 약 $50,300(+4.1%). 만기 뒤 5만 회복.",
+      "us_change": "+0.71",
+      "kr_change": "+0.44",
+      "crypto_change": "+4.1",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-26-morning.html",
+      "md_path": "2026-12-26-morning.md",
+      "created_at": "2026-12-26T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.03% (보합)",
+        "dxy": "약 106.3 (보합권)",
+        "wti": "$80.93 (-0.4%)",
+        "gold": "약 $3,640 (+0.4~0.8%)",
+        "usdkrw": "1,335.4원 (-3.5원)",
+        "vix": "14.82 (-0.86p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "반도체, 수출 최고·주가 반토막",
+          "body": "12월 1~20일 수출 393억 달러(+237%). 그런데 삼성·하이닉스는 고점보다 50~60% 낮아요. 칩 규제와 중국 대응이 변수예요."
+        },
+        {
+          "title": "연말 배당, 28일이 막차",
+          "body": "배당기준일이 12/31인 종목은 28일까지 사야 해요. 기준일을 이듬해로 옮긴 회사가 많으니 공시부터 확인하세요."
+        },
+        {
+          "title": "비트코인 5만 달러 회복",
+          "body": "약 96억 달러 옵션 만기를 넘기고 반등했어요. 24일 현물 ETF에도 자금 유입. 공포지수는 15로 아직 극단적 공포예요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/28(월)",
+          "event": "한·미 증시 재개 · 연말 배당 매수 마감",
+          "importance": "info"
+        },
+        {
+          "date": "12/30(수)",
+          "event": "韓 증시 올해 마지막 거래일",
+          "importance": "info"
+        },
+        {
+          "date": "12/31(목) 04:00",
+          "event": "美 FOMC 회의록 공개 (예정)",
+          "importance": "warning"
+        },
+        {
+          "date": "1/1(금)",
+          "event": "韓 12월 수출입 동향 · 새해 제도 시행",
+          "importance": "info"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        },
+        {
+          "date": "1/13(수) 22:30",
+          "event": "美 12월 소비자물가(CPI)",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "얇은 거래 속 박스권",
+          "description": "중국 추가 조치 없음 + 유가 안정 → S&P 7,350~7,500, 코스피 5,150~5,350"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "반도체발 연말 조정",
+          "description": "중국 보복 구체화 또는 회의록의 강한 긴축 신호 → S&P 7,300·코스피 5,150 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "weekday": "금",
