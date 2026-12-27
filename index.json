@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 326,
+    "total_issues": 327,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-26",
+  "latest": "2026-12-28",
   "briefings": [
+    {
+      "date": "2026-12-28",
+      "weekday": "월",
+      "vol": 327,
+      "theme": "Chip Law Year End",
+      "tagline": "트럼프, 칩 수출법 서명 없이 발효 허용",
+      "tldr_us": "S&P 7,430.93(+0.71%, 12/24). 연말 장 재개.",
+      "tldr_kr": "코스피 5,246.43(+0.44%, 12/24). 내일 배당락.",
+      "tldr_crypto": "BTC 약 $49,600(+0.8%). 5만 아래 숨 고르기.",
+      "us_change": "+0.71",
+      "kr_change": "+0.44",
+      "crypto_change": "+0.8",
+      "tags": [
+        "bull",
+        "event"
+      ],
+      "html_path": "2026-12-28-morning.html",
+      "md_path": "2026-12-28-morning.md",
+      "created_at": "2026-12-28T07:00:00+09:00",
+      "macro": {
+        "us_10y": "약 5.03% (보합)",
+        "dxy": "약 106.3 (보합권)",
+        "wti": "$80.93 (-0.4%)",
+        "gold": "약 $3,640 (+0.4~0.8%)",
+        "usdkrw": "1,335.4원 (-3.5원)",
+        "vix": "14.82 (-0.86p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "칩 수출통제법, 서명 없이 발효",
+          "body": "트럼프 대통령이 서명은 안 하되 거부권도 쓰지 않겠다고 했어요. 1/1 전후 법이 될 전망이라 중국 대응이 관건이에요."
+        },
+        {
+          "title": "내일은 배당락, 지수 착시 주의",
+          "body": "배당 매수는 오늘까지예요. 29일 하락의 일부는 배당 권리가 빠진 몫이니 악재로만 읽지 마세요."
+        },
+        {
+          "title": "SK하이닉스 HBM4E 양산",
+          "body": "당초 목표보다 앞당겨 차세대 AI 메모리 양산에 들어가요. 전력 효율은 이전 세대보다 20% 넘게 좋아졌어요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/29(화)",
+          "event": "韓 배당락일",
+          "importance": "info"
+        },
+        {
+          "date": "12/30(수)",
+          "event": "韓 올해 마지막 거래일 · 11월 산업활동",
+          "importance": "info"
+        },
+        {
+          "date": "12/31(목) 04:00",
+          "event": "美 연준(FOMC) 12월 회의록",
+          "importance": "warning"
+        },
+        {
+          "date": "12/31(목) 08:00",
+          "event": "韓 12월 소비자물가",
+          "importance": "info"
+        },
+        {
+          "date": "1/1(금)",
+          "event": "韓 12월 수출입 · 칩법 발효 시한 전후",
+          "importance": "warning"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "얇은 거래 속 박스권",
+          "description": "중국의 추가 조치가 말에 그치면 코스피 5,150~5,300, S&P 7,350~7,500"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "반도체발 연말 조정",
+          "description": "중국 보복이 구체화되거나 회의록이 강한 긴축을 비치면 코스피 5,150 하회"
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "weekday": "토",
