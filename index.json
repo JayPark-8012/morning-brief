@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 327,
+    "total_issues": 328,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-28",
+  "latest": "2026-12-29",
   "briefings": [
+    {
+      "date": "2026-12-29",
+      "weekday": "화",
+      "vol": 328,
+      "theme": "Cuba Strike Year End",
+      "tagline": "미국의 쿠바 공습, 연말 시장이 흔들렸어요",
+      "tldr_us": "S&P 7,418.97(-0.16%). 쿠바 공습에 소폭 하락.",
+      "tldr_kr": "코스피 5,139.09(-2.05%). 오늘은 배당락.",
+      "tldr_crypto": "BTC 약 $48,600(-2.0%). 극단적 공포.",
+      "us_change": "-0.16",
+      "kr_change": "-2.05",
+      "crypto_change": "-2.0",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-29-morning.html",
+      "md_path": "2026-12-29-morning.md",
+      "created_at": "2026-12-29T07:00:00+09:00",
+      "macro": {
+        "us_10y": "5.04% (+1bp)",
+        "dxy": "106.4 (+0.3%)",
+        "wti": "$80.12 (-1.0%)",
+        "gold": "$3,608 (-1.1%)",
+        "usdkrw": "1,335.8원 (+1.7원)",
+        "vix": "15.43 (+0.61p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "미국, 쿠바 군사시설 공습",
+          "body": "드론·미사일 위협을 이유로 아바나를 타격했어요. 증시 하락은 작았지만 쿠바의 대응이 다음 변수예요."
+        },
+        {
+          "title": "코스피 2% 급락, 오늘 배당락",
+          "body": "개인이 2조 원 넘게 팔며 5,139로 밀렸어요. 오늘 하락의 일부는 배당 권리가 빠진 몫이에요."
+        },
+        {
+          "title": "美, 中 D램사 명단에서 삭제",
+          "body": "CXMT를 군사기업 명단에서 빼기로 했어요. 메모리주엔 경쟁 부담이지만 수출통제는 그대로예요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/29(화)",
+          "event": "韓 배당락일",
+          "importance": "info"
+        },
+        {
+          "date": "12/30(수)",
+          "event": "韓 올해 마지막 거래일 · 11월 산업활동",
+          "importance": "info"
+        },
+        {
+          "date": "12/31(목) 04:00",
+          "event": "美 연준(FOMC) 12월 회의록",
+          "importance": "warning"
+        },
+        {
+          "date": "12/31(목) 08:00",
+          "event": "韓 12월 소비자물가",
+          "importance": "info"
+        },
+        {
+          "date": "1/1(금)",
+          "event": "韓 12월 수출입 발표",
+          "importance": "warning"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "충돌 제한, 연말 관망",
+          "description": "쿠바 보복이 없으면 코스피 5,050~5,200, S&P 7,370~7,470"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "악재 겹친 추가 조정",
+          "description": "보복이나 중국의 맞대응이 나오면 코스피 5,050 하회, S&P 7,370 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-28",
       "weekday": "월",
