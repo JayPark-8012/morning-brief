@@ -7,12 +7,99 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 329,
+    "total_issues": 330,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-30",
+  "latest": "2026-12-31",
   "briefings": [
+    {
+      "date": "2026-12-31",
+      "weekday": "목",
+      "vol": 330,
+      "theme": "Hawkish Minutes Year End",
+      "tagline": "연준의 추가 인상 신호에 뉴욕 증시 사흘째 하락",
+      "tldr_us": "S&P 7,331.44(-0.84%). 긴축 부담에 사흘째 하락.",
+      "tldr_kr": "코스피 5,177.80(-1.16%). 올해 거래 마감.",
+      "tldr_crypto": "BTC 약 $48,700(+1.4%). 극단적 공포.",
+      "us_change": "-0.84",
+      "kr_change": "-1.16",
+      "crypto_change": "+1.4",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2026-12-31-morning.html",
+      "md_path": "2026-12-31-morning.md",
+      "created_at": "2026-12-31T07:00:00+09:00",
+      "macro": {
+        "us_10y": "5.07% (+1bp)",
+        "dxy": "107.0 (+0.2%)",
+        "wti": "$76.36 (-3.3%)",
+        "gold": "$3,532 (-0.7%)",
+        "usdkrw": "1,333.0원 (+2.7원)",
+        "vix": "16.82 (+1.27p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "연준 “금리 더 올려야”",
+          "body": "12월 회의록에서 거의 모든 위원이 추가 인상이 적절하다고 봤어요. 1월 인상 확률은 약 85%예요."
+        },
+        {
+          "title": "코스피 올해 23% 올라 마감",
+          "body": "마지막 날은 1.2% 내린 5,177.80이에요. 새해 첫 장은 1월 4일 오전 10시에 열려요."
+        },
+        {
+          "title": "구글 제미나이 코드 유출",
+          "body": "해커가 제미나이 4의 일부 코드를 복사해 갔어요. 개발사는 테스트 서버 권한을 점검할 때예요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "12/31(목) 08:00",
+          "event": "韓 12월·연간 소비자물가",
+          "importance": "info",
+          "consensus": "2.6%"
+        },
+        {
+          "date": "1/1(금)",
+          "event": "韓 12월·연간 수출입 발표",
+          "importance": "warning"
+        },
+        {
+          "date": "1/4(월) 10:00",
+          "event": "韓 새해 첫 거래일",
+          "importance": "info"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        },
+        {
+          "date": "1/13(수) 22:30",
+          "event": "美 12월 소비자물가",
+          "importance": "warning"
+        },
+        {
+          "date": "1/28(목) 04:00",
+          "event": "美 연준 금리 결정",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "수출 확인하며 관망",
+          "description": "수출이 견조하면 코스피 5,100~5,300, S&P 7,270~7,400"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "긴축 부담에 추가 조정",
+          "description": "10년 금리 5.15% 돌파나 수출 둔화 땐 코스피 5,100 하회, S&P 7,270 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-30",
       "weekday": "수",
