@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 330,
+    "total_issues": 331,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2026-12-31",
+  "latest": "2027-01-01",
   "briefings": [
+    {
+      "date": "2027-01-01",
+      "weekday": "금",
+      "vol": 331,
+      "theme": "Iran Jitters New Year",
+      "tagline": "이란 공습설에 유가 급등, 뉴욕은 하락 마감",
+      "tldr_us": "S&P 7,265.61(-0.90%). 유가·금리 급등에 하락.",
+      "tldr_kr": "신정 휴장. 1/4 오전 10시 새해 첫 장.",
+      "tldr_crypto": "BTC 약 $49,400(+1.3%). 올해 44% 하락.",
+      "us_change": "-0.90",
+      "kr_change": "-1.16",
+      "crypto_change": "+1.3",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2027-01-01-morning.html",
+      "md_path": "2027-01-01-morning.md",
+      "created_at": "2027-01-01T07:00:00+09:00",
+      "macro": {
+        "us_10y": "5.20% (+14bp)",
+        "dxy": "107.5 (+0.4%)",
+        "wti": "$80.87 (+5.9%)",
+        "gold": "$3,597 (+1.8%)",
+        "usdkrw": "1,333.0원 (휴장)",
+        "vix": "17.69 (+0.87p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "이란 공습설에 유가 6% 급등",
+          "body": "WTI는 $80.87, 미국 10년 금리는 5.20%로 뛰었어요. S&P 500은 0.9% 내려 나흘째 하락했어요."
+        },
+        {
+          "title": "올해 국내 물가 2.7% 상승",
+          "body": "3년 만에 가장 높아요. 12월은 2.9%였어요. 금리가 빨리 내리긴 어려운 흐름이에요."
+        },
+        {
+          "title": "미국, 구리에 관세 15%",
+          "body": "1월 1일부터 정제 구리에 매겨요. 데이터센터와 전력 설비 비용에 번질 수 있어요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "1/1(금) 09:00",
+          "event": "韓 12월·연간 수출입 발표",
+          "importance": "warning"
+        },
+        {
+          "date": "1/4(월) 10:00",
+          "event": "韓 새해 첫 거래일",
+          "importance": "info"
+        },
+        {
+          "date": "1/6(수) 00:00",
+          "event": "美 12월 ISM 제조업지수",
+          "importance": "info"
+        },
+        {
+          "date": "1/6(수)~9(토)",
+          "event": "CES 2027 (라스베이거스)",
+          "importance": "info"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        },
+        {
+          "date": "1/13(수) 22:30",
+          "event": "美 12월 소비자물가",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "수출 확인하며 숨 고르기",
+          "description": "이란 확전이 없고 수출이 견조하면 코스피 5,050~5,300, S&P 7,200~7,350"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "유가발 긴축 공포",
+          "description": "실제 공습이나 10년 금리 5.3% 돌파 땐 코스피 5,050 하회, S&P 7,200 이탈"
+        }
+      }
+    },
     {
       "date": "2026-12-31",
       "weekday": "목",
