@@ -7,12 +7,98 @@
     "publish_time": "07:00 KST"
   },
   "stats": {
-    "total_issues": 331,
+    "total_issues": 332,
     "avg_read_minutes": 5,
     "data_sources": 15
   },
-  "latest": "2027-01-01",
+  "latest": "2027-01-02",
   "briefings": [
+    {
+      "date": "2027-01-02",
+      "weekday": "토",
+      "vol": 332,
+      "theme": "Trillion Dollar Exports",
+      "tagline": "한국 수출 1조 달러, 뉴욕은 주간 2% 하락",
+      "tldr_us": "S&P 7,265.61(-0.90%). 휴장, 주간 -2.2%.",
+      "tldr_kr": "코스피 5,177.80(-1.16%). 작년 수출 1조 달러.",
+      "tldr_crypto": "BTC 약 $47,700(-3.4%). 새해 약세.",
+      "us_change": "-0.90",
+      "kr_change": "-1.16",
+      "crypto_change": "-3.4",
+      "tags": [
+        "bear",
+        "event"
+      ],
+      "html_path": "2027-01-02-morning.html",
+      "md_path": "2027-01-02-morning.md",
+      "created_at": "2027-01-02T07:00:00+09:00",
+      "macro": {
+        "us_10y": "5.20% (+14bp)",
+        "dxy": "107.4 (+0.4%)",
+        "wti": "$80.87 (+5.9%)",
+        "gold": "$3,597 (+1.8%)",
+        "usdkrw": "1,333.0원 (휴장)",
+        "vix": "17.69 (+0.87p)"
+      },
+      "telegram_top3": [
+        {
+          "title": "작년 수출 1조 달러 돌파",
+          "body": "1조1,931억 달러로 68% 늘었어요. 반도체가 45%예요. 8일 삼성전자 실적으로 흐름을 확인해요."
+        },
+        {
+          "title": "뉴욕, 연말 주간 2% 하락",
+          "body": "S&P는 한 주 2.2% 내렸지만 연간으로는 6.1% 올랐어요. 10년 금리는 5.20%로 해를 마쳤어요."
+        },
+        {
+          "title": "호르무즈 긴장 계속",
+          "body": "이란은 유조선 기뢰 피해를 주장했어요(미확인). 3일 지역 외무장관 회의가 분수령이에요."
+        }
+      ],
+      "calendar": [
+        {
+          "date": "1/3(일)",
+          "event": "이란 주최 외무장관 회의",
+          "importance": "warning"
+        },
+        {
+          "date": "1/4(월) 10:00",
+          "event": "韓 새해 첫 거래일",
+          "importance": "info"
+        },
+        {
+          "date": "1/6(수) 00:00",
+          "event": "美 12월 ISM 제조업지수",
+          "importance": "info"
+        },
+        {
+          "date": "1/6(수)~9(토)",
+          "event": "CES 2027 (라스베이거스)",
+          "importance": "info"
+        },
+        {
+          "date": "1/8(금)",
+          "event": "삼성전자 4분기 잠정실적",
+          "importance": "warning"
+        },
+        {
+          "date": "1/8(금) 22:30",
+          "event": "美 12월 고용보고서",
+          "importance": "warning"
+        }
+      ],
+      "scenarios": {
+        "main": {
+          "probability": 60,
+          "title": "실적 기대로 버티기",
+          "description": "중동 확전이 없고 삼성 실적이 예상에 가까우면 코스피 5,050~5,300, S&P 7,200~7,350"
+        },
+        "risk": {
+          "probability": 40,
+          "title": "금리·유가 이중 압박",
+          "description": "호르무즈 충돌이 커지거나 고용이 과열이면 코스피 5,050 하회, S&P 7,200 이탈"
+        }
+      }
+    },
     {
       "date": "2027-01-01",
       "weekday": "금",

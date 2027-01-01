@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0F1115">
+<title>Morning Brief Vol.332 · 한국 수출 1조 달러, 뉴욕은 주간 2% 하락</title>
+<meta name="description" content="2027년 1월 2일 (토) 브리핑 — 한국 수출 1조 달러, 뉴욕은 주간 2% 하락. 반도체가 끌고 간 2026년을 정리해요.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg-primary: #0F1115;
+    --bg-elevated: #1A1D24;
+    --bg-card: #1F232C;
+    --bg-hover: #252932;
+    --bg-deeper: #0A0C10;
+    --text-primary: #F0EAE0;
+    --text-secondary: #A8A29A;
+    --text-tertiary: #6B6862;
+    --gold: #D4A857;
+    --gold-bright: #E8C078;
+    --gold-glow: rgba(212,168,87,0.15);
+    --bull: #26A69A;
+    --bear: #EF5350;
+    --bull-bg: rgba(38,166,154,0.1);
+    --bear-bg: rgba(239,83,80,0.1);
+    --border: #2D3138;
+    --border-strong: #3A3F49;
+    --border-gold: rgba(212,168,87,0.3);
+    --info-bg: rgba(91,155,213,0.1);
+    --info-border: #5B9BD5;
+    --warn-bg: rgba(232,192,120,0.12);
+    --warn-border: #E8C078;
+    --font-body: 'Pretendard', -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+  [data-theme="light"] {
+    --bg-primary: #FAF8F3;
+    --bg-elevated: #FFFFFF;
+    --bg-card: #FFFFFF;
+    --bg-hover: #F5F1E8;
+    --bg-deeper: #F0EBE0;
+    --text-primary: #1A1D24;
+    --text-secondary: #4A4843;
+    --text-tertiary: #6B6862;
+    --gold: #A07F3F;
+    --gold-bright: #7A5F2F;
+    --gold-glow: rgba(160,127,63,0.1);
+    --border: #E5DFD0;
+    --border-strong: #C9C2B0;
+    --border-gold: rgba(160,127,63,0.4);
+    --info-bg: rgba(91,155,213,0.08);
+    --warn-bg: rgba(160,127,63,0.1);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body { background: var(--bg-primary); color: var(--text-primary); font-family: var(--font-body); font-size: 16px; line-height: 1.7; transition: background .3s, color .3s; }
+  a { color: var(--gold-bright); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  a:hover { color: var(--gold); border-bottom-style: solid; }
+  strong { color: var(--gold-bright); font-weight: 700; }
+  .top-header { position: sticky; top: 0; z-index: 100; background: rgba(15,17,21,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); }
+  [data-theme="light"] .top-header { background: rgba(250,248,243,0.9); }
+  .header-inner { max-width: 920px; margin: 0 auto; padding: .75rem 1.25rem; display: flex; align-items: center; justify-content: space-between; }
+  .header-brand { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; text-decoration: none; }
+  .brand-mark { font-weight: 800; font-size: 1.25rem; color: var(--gold); line-height: 1; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1; }
+  .brand-text .ko { font-size: 0.7rem; color: var(--text-tertiary); letter-spacing: 0.15em; margin-top: 2px; }
+  .brand-text .en { font-size: 0.95rem; color: var(--text-primary); font-weight: 600; }
+  .header-actions { display: flex; gap: 0.5rem; }
+  .icon-btn { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: var(--text-secondary); cursor: pointer; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+  .icon-btn:hover { border-color: var(--gold); color: var(--gold); }
+  main { max-width: 920px; margin: 0 auto; padding: 0 1.25rem; }
+  section { padding: 2.5rem 0; border-bottom: 1px dashed var(--border); }
+  section:last-child { border-bottom: none; }
+  .hero { padding-top: 2.5rem; }
+  .hero-meta { font-family: var(--font-mono); font-size: .8rem; color: var(--text-tertiary); letter-spacing: .12em; margin-bottom: 1.25rem; }
+  .hero-meta .vol { color: var(--gold); }
+  .hero-title { font-weight: 800; font-size: clamp(1.7rem, 4.5vw, 2.3rem); line-height: 1.3; margin-bottom: .8rem; }
+  .hero-sub { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7; max-width: 680px; }
+  .tldr-grid { display: grid; gap: .75rem; margin-top: 2rem; }
+  .tldr-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; padding: 1rem 1.2rem; background: var(--bg-elevated); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 4px; }
+  .tldr-flag { font-size: 1.6rem; }
+  .tldr-label { font-family: var(--font-mono); font-size: .7rem; color: var(--text-tertiary); letter-spacing: .1em; margin-bottom: .2rem; }
+  .tldr-text { font-size: .95rem; line-height: 1.5; }
+  .tldr-change { font-family: var(--font-mono); font-size: 1.05rem; font-weight: 700; padding: .35rem .65rem; border-radius: 4px; }
+  .change-flat { color: var(--text-secondary); background: var(--bg-hover); }
+  .change-bull { color: var(--bull); background: var(--bull-bg); }
+  .change-bear { color: var(--bear); background: var(--bear-bg); }
+  .change-neutral { color: var(--text-secondary); background: var(--bg-deeper); }
+  .sec-head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: .8rem; border-bottom: 1px solid var(--border); }
+  .sec-num { font-family: var(--font-mono); font-weight: 700; font-size: .78rem; color: var(--gold); padding: .25rem .5rem; background: var(--gold-glow); border-radius: 3px; }
+  .sec-title { font-weight: 700; font-size: 1.35rem; }
+  .sec-sub { font-family: var(--font-mono); font-size: .7rem; color: var(--text-tertiary); margin-left: auto; letter-spacing: .12em; text-transform: uppercase; }
+  .macro-table { width: 100%; border-collapse: collapse; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: .92rem; }
+  .macro-table th, .macro-table td { padding: .85rem 1rem; text-align: left; border-bottom: 1px solid var(--border); }
+  .macro-table thead th { background: var(--bg-deeper); font-family: var(--font-mono); font-size: .75rem; color: var(--text-tertiary); letter-spacing: .1em; text-transform: uppercase; }
+  .macro-table tbody tr:last-child td { border-bottom: none; }
+  .macro-name { font-weight: 700; color: var(--gold-bright); font-family: var(--font-mono); font-size: .88rem; }
+  .macro-value { font-family: var(--font-mono); font-weight: 600; }
+  .macro-chg { font-family: var(--font-mono); font-weight: 600; font-size: .88rem; }
+  .macro-up { color: var(--bear); }
+  .macro-down { color: var(--bull); }
+  .macro-flat { color: var(--text-secondary); }
+  .macro-note { font-size: .85rem; color: var(--text-secondary); }
+  .macro-summary { margin-top: 1rem; padding: .9rem 1.1rem; background: var(--info-bg); border-left: 3px solid var(--info-border); border-radius: 4px; font-size: .9rem; line-height: 1.65; }
+  .deep { background: linear-gradient(135deg, var(--bg-card), var(--bg-elevated)); border: 1px solid var(--border-gold); border-radius: 10px; padding: 1.8rem 1.6rem; }
+  .deep-tag { font-family: var(--font-mono); font-size: .72rem; color: var(--gold); letter-spacing: .18em; margin-bottom: 1rem; }
+  .deep-title { font-weight: 800; font-size: 1.35rem; line-height: 1.4; margin-bottom: 1.2rem; }
+  .deep-body { font-size: .96rem; line-height: 1.8; margin-bottom: 1.2rem; }
+  .deep-body p { margin-bottom: 1rem; }
+  .stat-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .6rem; margin: 1.3rem 0; }
+  .stat-card { padding: .9rem 1rem; background: var(--bg-deeper); border: 1px solid var(--border); border-radius: 6px; }
+  .stat-label { font-family: var(--font-mono); font-size: .68rem; color: var(--text-tertiary); letter-spacing: .1em; margin-bottom: .3rem; }
+  .stat-value { font-family: var(--font-mono); font-size: 1.1rem; font-weight: 700; color: var(--gold-bright); }
+  .stat-note { font-size: .75rem; color: var(--text-secondary); margin-top: .3rem; line-height: 1.4; }
+  .domino { display: grid; gap: .5rem; margin: 1.3rem 0; }
+  .domino-row { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; padding: .7rem .9rem; background: var(--bg-deeper); border: 1px solid var(--border); border-radius: 6px; font-size: .88rem; }
+  .domino-box { font-family: var(--font-mono); font-size: .8rem; font-weight: 600; color: var(--gold-bright); padding: .2rem .55rem; background: var(--gold-glow); border-radius: 3px; white-space: nowrap; }
+  .domino-arrow { color: var(--gold); font-weight: 700; }
+  .so-what { padding: 1rem 1.2rem; background: var(--info-bg); border-left: 3px solid var(--info-border); border-radius: 4px; margin-top: 1rem; font-size: .92rem; line-height: 1.65; }
+  .so-what::before { content: '🎯 그래서 나한테 무슨 의미?'; display: block; font-weight: 700; color: var(--info-border); margin-bottom: .4rem; font-size: .82rem; }
+  .term-box { padding: .95rem 1.15rem; background: var(--warn-bg); border-left: 3px solid var(--warn-border); border-radius: 4px; margin: 1.1rem 0; font-size: .89rem; line-height: 1.65; }
+  .term-box .term-title { display: block; font-weight: 700; color: var(--gold-bright); margin-bottom: .35rem; font-size: .86rem; }
+  .deep-sources { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dashed var(--border); font-size: .82rem; color: var(--text-tertiary); }
+  .source-chip { display: inline-block; padding: .25rem .65rem; background: var(--bg-deeper); border: 1px solid var(--border); border-radius: 99px; font-family: var(--font-mono); font-size: .72rem; color: var(--text-secondary) !important; border-bottom: none !important; }
+  .source-chip:hover { border-color: var(--gold); color: var(--gold) !important; }
+  .five { display: grid; gap: 1rem; }
+  .news-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px; padding: 1.4rem 1.5rem; }
+  .news-meta { display: flex; align-items: center; gap: .6rem; margin-bottom: .7rem; font-family: var(--font-mono); font-size: .72rem; color: var(--text-tertiary); }
+  .news-rank { color: var(--gold); font-weight: 700; padding: .2rem .45rem; background: var(--gold-glow); border-radius: 3px; }
+  .news-cat { color: var(--text-secondary); letter-spacing: .08em; }
+  .news-time { margin-left: auto; }
+  .news-headline { font-weight: 700; font-size: 1.1rem; line-height: 1.45; margin-bottom: .8rem; }
+  .news-body { font-size: .93rem; line-height: 1.8; }
+  .news-body p { margin-bottom: .7rem; }
+  .news-conclusion { margin-top: 1rem; padding: .8rem 1rem; background: var(--bg-deeper); border-left: 3px solid var(--gold); border-radius: 4px; font-size: .9rem; line-height: 1.55; }
+  .news-conclusion::before { content: '→ 그래서 뭐? '; color: var(--gold); font-weight: 700; }
+  .news-sources { margin-top: .9rem; padding-top: .7rem; border-top: 1px dashed var(--border); font-size: .8rem; color: var(--text-tertiary); }
+  .news-sources a { color: var(--text-secondary); border-bottom-style: dotted; margin: 0 .15rem; }
+  .markets { display: grid; gap: 1.2rem; }
+  .market-card { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px; padding: 1.3rem 1.4rem; }
+  .market-card.us { border-top: 3px solid #5B9BD5; }
+  .market-card.kr { border-top: 3px solid #D4A857; }
+  .market-card.crypto { border-top: 3px solid #F7931A; }
+  .market-head { display: flex; align-items: baseline; gap: .6rem; margin-bottom: .9rem; }
+  .market-flag { font-size: 1.4rem; }
+  .market-title { font-weight: 700; font-size: 1.05rem; }
+  .market-time { margin-left: auto; font-family: var(--font-mono); font-size: .72rem; color: var(--text-tertiary); }
+  .mkt-table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-bottom: .8rem; }
+  .mkt-table th, .mkt-table td { padding: .55rem .7rem; text-align: left; border-bottom: 1px solid var(--border); }
+  .mkt-table thead th { font-family: var(--font-mono); font-size: .7rem; color: var(--text-tertiary); letter-spacing: .08em; text-transform: uppercase; background: var(--bg-deeper); }
+  .mkt-table tbody tr:last-child td { border-bottom: none; }
+  .mkt-table .mkt-name { font-weight: 600; }
+  .mkt-table .mkt-val { font-family: var(--font-mono); font-weight: 600; }
+  .mkt-table .mkt-chg { font-family: var(--font-mono); font-weight: 700; }
+  .mkt-flow { font-size: .85rem; color: var(--text-secondary); padding: .55rem .8rem; background: var(--bg-deeper); border-radius: 4px; margin-bottom: .7rem; line-height: 1.55; }
+  .mkt-comment { padding: .7rem .9rem; background: var(--gold-glow); border-left: 3px solid var(--gold); border-radius: 4px; font-size: .88rem; line-height: 1.6; }
+  .mkt-comment::before { content: '💬 '; }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.2rem; font-size: .8rem; color: var(--text-tertiary); }
+  .filter-chip { padding: .3rem .7rem; background: var(--bg-deeper); border: 1px solid var(--border); border-radius: 99px; font-family: var(--font-mono); }
+  .headline-list { display: grid; gap: .7rem; }
+  .h-item { padding: 1rem 1.2rem; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 6px; }
+  .h-title { font-weight: 600; font-size: .98rem; margin-bottom: .4rem; line-height: 1.4; }
+  .h-desc { font-size: .87rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: .5rem; }
+  .h-meta { font-family: var(--font-mono); font-size: .72rem; color: var(--text-tertiary); }
+  .h-meta a { color: var(--text-secondary); border-bottom-style: dotted; margin: 0 .15rem; font-size: .72rem; }
+  .re-snapshot { padding: 1.1rem 1.3rem; background: var(--bg-deeper); border: 1px solid var(--border); border-radius: 6px; margin-bottom: 1.2rem; font-size: .9rem; line-height: 1.7; }
+  .re-snapshot strong { color: var(--gold-bright); }
+  .re-grid { display: grid; gap: 1rem; }
+  .re-card { padding: 1.3rem 1.4rem; background: var(--bg-elevated); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .re-title { font-weight: 700; font-size: 1.02rem; margin-bottom: .6rem; }
+  .re-body { font-size: .92rem; line-height: 1.75; }
+  .re-body p { margin-bottom: .55rem; }
+  .re-sources { margin-top: .8rem; padding-top: .7rem; border-top: 1px dashed var(--border); font-size: .78rem; color: var(--text-tertiary); }
+  .re-sources a { color: var(--text-secondary); border-bottom-style: dotted; margin: 0 .15rem; }
+  .analyst-box { padding: 1.5rem 1.6rem; background: linear-gradient(135deg, var(--bg-card), var(--bg-elevated)); border: 1px solid var(--border-gold); border-radius: 8px; margin-bottom: 1.2rem; }
+  .analyst-tag { font-family: var(--font-mono); font-size: .72rem; color: var(--gold); letter-spacing: .15em; margin-bottom: .8rem; }
+  .analyst-body { font-size: .96rem; line-height: 1.85; }
+  .analyst-body p { margin-bottom: .8rem; }
+  .scenarios { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.2rem; }
+  .sc-card { padding: 1.4rem 1.5rem; background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 8px; }
+  .sc-card.main { border-left: 3px solid var(--bull); }
+  .sc-card.alt { border-left: 3px solid var(--bear); }
+  .sc-prob { font-family: var(--font-mono); font-size: .8rem; color: var(--gold); letter-spacing: .1em; margin-bottom: .5rem; }
+  .sc-title { font-weight: 700; font-size: 1.05rem; margin-bottom: .7rem; }
+  .sc-body { font-size: .9rem; color: var(--text-secondary); line-height: 1.7; }
+  .action-box { padding: 1.1rem 1.3rem; background: var(--bg-deeper); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 6px; }
+  .action-title { font-weight: 700; font-size: .92rem; color: var(--gold); margin-bottom: .6rem; }
+  .action-list { list-style: none; padding: 0; margin: 0; }
+  .action-list li { padding: .35rem 0; padding-left: 1.2rem; position: relative; font-size: .9rem; line-height: 1.6; }
+  .action-list li::before { content: '▸'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+  .cal-grid { display: grid; gap: .7rem; }
+  .cal-item { display: grid; grid-template-columns: 110px 1fr; gap: 1rem; padding: 1rem 1.2rem; background: var(--bg-elevated); border: 1px solid var(--border); border-left: 3px solid var(--info-border); border-radius: 6px; align-items: center; }
+  .cal-item.warn { border-left-color: var(--warn-border); background: var(--warn-bg); }
+  .cal-item.secondary { border-left-color: var(--border); }
+  .cal-item.info { border-left-color: var(--info-border); background: var(--info-bg); }
+  .cal-date { font-family: var(--font-mono); font-size: .85rem; font-weight: 700; color: var(--gold-bright); }
+  .cal-event { font-weight: 600; margin-bottom: .25rem; font-size: .98rem; }
+  .cal-desc { font-size: .85rem; color: var(--text-secondary); line-height: 1.55; }
+  .disclaimer { margin-top: 2rem; padding: 1rem 1.2rem; background: var(--bg-deeper); border: 1px dashed var(--border); border-radius: 6px; font-size: .78rem; color: var(--text-tertiary); line-height: 1.6; }
+  @media (max-width: 720px) {
+    .scenarios { grid-template-columns: 1fr; }
+    .tldr-card { grid-template-columns: auto 1fr; }
+    .tldr-change { grid-column: 2; justify-self: start; margin-top: .3rem; }
+    .cal-item { grid-template-columns: 1fr; gap: .3rem; }
+    .macro-table th, .macro-table td { padding: .6rem .55rem; font-size: .82rem; }
+    .mkt-table th, .mkt-table td { padding: .45rem .5rem; font-size: .82rem; }
+  }
+</style>
+<script>
+  (function() {
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+</script>
+</head>
+<body>
+
+<header class="top-header">
+  <div class="header-inner">
+    <a href="/index.html" class="header-brand">
+      <div class="brand-mark">M</div>
+      <div class="brand-text">
+        <div class="en">Morning Brief</div>
+        <div class="ko">데일리 경제 브리핑</div>
+      </div>
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" title="테마 변경">🌙</button>
+      <button class="icon-btn" title="공유" onclick="navigator.share &amp;&amp; navigator.share({title: document.title, url: location.href})">↗</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+<div class="hero-meta"><span class="vol">Vol.332</span> · 2027.01.02 (토) · 📖 12분 읽기 · 위클리</div>
+<h1 class="hero-title">한국 수출 1조 달러, 뉴욕은 주간 2% 하락</h1>
+<p class="hero-sub">반도체가 끌고 간 2026년을 정리해요</p>
+<div class="tldr-grid">
+<div class="tldr-card"><div class="tldr-flag">🇺🇸</div><div class="tldr-content"><div class="tldr-label">미국 (12/31 목 마감, 주간)</div><div class="tldr-text">S&amp;P <strong>7,265.61</strong>, 연말 한 주 밀렸어요</div></div><div class="tldr-change change-bear">-2.2%</div></div>
+<div class="tldr-card"><div class="tldr-flag">🇰🇷</div><div class="tldr-content"><div class="tldr-label">한국 (12/30 마감, 주간)</div><div class="tldr-text">코스피 <strong>5,177.80</strong>, 반도체 약세</div></div><div class="tldr-change change-bear">-1.3%</div></div>
+<div class="tldr-card"><div class="tldr-flag">₿</div><div class="tldr-content"><div class="tldr-label">코인 (1/2 토 아침, 24h)</div><div class="tldr-text">BTC <strong>약 $47,700</strong>, 새해부터 약세</div></div><div class="tldr-change change-bear">-3.4%</div></div>
+</div>
+</section>
+<section id="macro">
+<div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">📊 거시 환경 한눈에</h2><span class="sec-sub">Macro · 12/31 (목) 기준</span></div>
+<table class="macro-table"><thead><tr><th>지표</th><th>현재값</th><th>전일 대비</th><th>시사점</th></tr></thead><tbody>
+<tr><td class="macro-name">美 10Y</td><td class="macro-value">5.20%</td><td class="macro-chg macro-up">▲ +14bp</td><td class="macro-note">한 주 +17bp</td></tr>
+<tr><td class="macro-name">DXY</td><td class="macro-value">107.4</td><td class="macro-chg macro-up">▲ +0.4%</td><td class="macro-note">한 주 +1.3%</td></tr>
+<tr><td class="macro-name">WTI</td><td class="macro-value">$80.87</td><td class="macro-chg macro-up">▲ +5.9%</td><td class="macro-note">주간으론 제자리</td></tr>
+<tr><td class="macro-name">금</td><td class="macro-value">$3,597</td><td class="macro-chg macro-up">▲ +1.8%</td><td class="macro-note">주간 -1.4%</td></tr>
+<tr><td class="macro-name">USD/KRW</td><td class="macro-value">1,333.0원</td><td class="macro-chg macro-flat">― 휴장</td><td class="macro-note">12/30 종가</td></tr>
+<tr><td class="macro-name">VIX</td><td class="macro-value">17.69</td><td class="macro-chg macro-up">▲ +0.87p</td><td class="macro-note">한 주 +2.9p</td></tr>
+</tbody></table>
+<div class="macro-summary"><strong>한 줄 종합</strong> — 1월 1일은 한·미 모두 휴장이라 표는 12월 마지막 거래 기준이에요. 한 주 동안 금리·달러·공포지수가 함께 올랐어요. DXY는 달러 인덱스, WTI는 서부텍사스산 원유, VIX는 공포지수, bp는 0.01%포인트예요.</div>
+</section>
+<section id="deep-dive">
+<div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">⭐ 오늘의 깊은 이야기</h2><span class="sec-sub">Deep Dive</span></div>
+<div class="deep">
+<div class="deep-tag">[DEEP DIVE] · 📦 수출·반도체 · 🕒 1/1 (금) 발표</div>
+<h3 class="deep-title">수출 1조 달러, 절반 가까이 반도체</h3>
+<div class="deep-body"><p>작년 한국 수출이 1조1,931억 달러로 사상 처음 1조 달러를 넘었어요. 1년 새 68% 늘었고, 무역흑자 4,048억 달러는 종전 최고(2017년)의 4배가 넘어요. 12월 한 달만 1,413억 달러로 1년 전의 두 배예요.</p></div>
+<div class="stat-cards"><div class="stat-card"><div class="stat-label">연간 수출</div><div class="stat-value">$1.19조</div><div class="stat-note">전년 대비 +68%</div></div><div class="stat-card"><div class="stat-label">반도체 수출</div><div class="stat-value">$5,342억</div><div class="stat-note">+208%, 전체의 45%</div></div><div class="stat-card"><div class="stat-label">무역흑자</div><div class="stat-value">$4,048억</div><div class="stat-note">역대 최대</div></div></div>
+<div class="domino"><div class="domino-row"><span class="domino-box">AI 투자 확대</span><span class="domino-arrow">→</span><span>반도체 수요 ↑</span><span class="domino-arrow">→</span><span>반도체 수출 3배</span></div><div class="domino-row"><span class="domino-box">수출 급증</span><span class="domino-arrow">→</span><span>무역흑자 ↑</span><span class="domino-arrow">→</span><span>달러가 많이 들어옴</span></div></div>
+<div class="deep-body"><p>반도체를 빼고도 수출이 23% 늘었다는 건 반가운 대목이에요. 다만 자동차는 711억 달러로 1% 줄었고, 성장의 무게는 반도체에 실려 있어요. 중국(+100%)과 미국(+92%)으로 가는 물량이 크게 늘어, 두 나라의 규제와 경기에 민감해졌어요.</p><p>주가는 다른 얘기를 해요. 코스피는 연간 23% 올랐지만 하반기에만 39% 빠졌어요. 시장은 지난 성적보다 "이 속도가 이어질까"를 묻는 거예요. 범용 메모리 가격 하락 가능성이 대표적인 걱정이에요.</p></div>
+<div class="term-box"><span class="term-title">💡 잠깐, 무역흑자가 뭔데요?</span>판 돈(수출)이 산 돈(수입)보다 많다는 뜻이에요. 달러가 나라 안으로 더 들어오는 상태라 보통 원화와 기업 이익에 힘이 돼요.</div>
+<div class="deep-sources">📰 출처: <a href="https://www.newsis.com/view/NISX20270101_0003932140" target="_blank" rel="noopener" class="source-chip">뉴시스</a> <a href="https://news.nate.com/view/20270101n08109" target="_blank" rel="noopener" class="source-chip">네이트뉴스</a> <a href="https://www.sisa-news.com/news/article.html?no=282174" target="_blank" rel="noopener" class="source-chip">시사뉴스</a> <a href="https://biz.heraldcorp.com/article/10984422" target="_blank" rel="noopener" class="source-chip">헤럴드경제</a> <a href="https://www.heraldk.com/article/2026123115010845486" target="_blank" rel="noopener" class="source-chip">헤럴드경제</a></div>
+<div class="so-what">반도체주를 갖고 있다면 수출 기록보다 1월 8일 삼성전자 잠정실적과 메모리 가격 흐름을 보세요. 이미 알려진 좋은 성적만 보고 쫓아 사는 건 조심할 때예요.</div>
+</div>
+</section>
+<section id="five-things">
+<div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">📌 오늘의 5가지</h2><span class="sec-sub">Five Things</span></div>
+<div class="five">
+<div class="news-card"><div class="news-meta"><span class="news-rank">01</span><span class="news-cat">💹 시장·매크로</span><span class="news-time">🕒 12/31 (목) 마감</span></div><h3 class="news-headline">뉴욕, 연간은 플러스 마감</h3><div class="news-body"><p>연말 한 주 동안 S&amp;P는 2.2%, 나스닥은 2.8% 내렸어요. 그래도 연간으로는 S&amp;P 6.1%, 나스닥 5.4%, 다우 3% 올랐어요.</p><p>S&amp;P 상승폭은 2022년 이후 가장 작아요. 10년 금리가 5%를 넘은 채 해를 마친 게 부담이에요.</p></div><div class="news-conclusion">4년 연속 상승이지만 힘은 약해졌어요. 새해엔 금리 방향을 먼저 보세요.</div><div class="news-sources">📰 <a href="https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/" target="_blank" rel="noopener">WTOP(AP)</a> · <a href="https://www.marketscreener.com/news/s-p-500-advances-for-2026-despite-losses-in-final-four-months-ce7959d9dd8af526" target="_blank" rel="noopener">MarketScreener</a> · <a href="https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html" target="_blank" rel="noopener">CNBC</a></div></div>
+<div class="news-card"><div class="news-meta"><span class="news-rank">02</span><span class="news-cat">💼 기업·산업</span><span class="news-time">🕒 1/1 (금) 발표</span></div><h3 class="news-headline">BYD, 작년 판매 제자리</h3><div class="news-body"><p>중국 전기차 1위 BYD의 2026년 신에너지차 판매는 약 461만 대로 전년과 거의 같았어요(+0.07%). 대신 해외 판매가 185만 대로 77% 늘었어요.</p><p>테슬라의 4분기 인도량도 곧 나와요. 회사가 모은 시장 예상은 약 48만2천 대예요.</p></div><div class="news-conclusion">안방에서 막힌 중국 업체가 밖으로 나오는 흐름이에요. 국내 완성차는 해외 가격 경쟁에 주의하세요.</div><div class="news-sources">📰 <a href="https://cnevpost.com/2027/01/01/byd-sales-dec-2026/" target="_blank" rel="noopener">CnEVPost</a> · <a href="https://theevreport.com/tesla-q4-2026-delivery-consensus" target="_blank" rel="noopener">EV Report</a></div></div>
+<div class="news-card"><div class="news-meta"><span class="news-rank">03</span><span class="news-cat">🌍 정책·규제·정부</span><span class="news-time">🕒 1/1 (금) 시행</span></div><h3 class="news-headline">최저임금 1만700원 시작</h3><div class="news-body"><p>올해 최저임금은 시간당 1만700원으로 3.7% 올랐어요. 주 40시간이면 월 약 223만6천 원이에요.</p><p>국민연금 보험료율도 9.5%에서 10%로 올랐어요. 직장인은 회사와 반씩 나눠 내요.</p></div><div class="news-conclusion">직원이 있는 사업자라면 1월 급여부터 최저임금과 연금 요율을 반영하세요.</div><div class="news-sources">📰 <a href="https://www.dtoday.co.kr/news/articleView.html?idxno=813988" target="_blank" rel="noopener">일간투데이</a> · <a href="https://www.moneynlaw.co.kr/news/articleView.html?idxno=4377" target="_blank" rel="noopener">머니앤로</a></div></div>
+<div class="news-card"><div class="news-meta"><span class="news-rank">04</span><span class="news-cat">🌐 글로벌·지정학</span><span class="news-time">🕒 1/1 (금) 현지</span></div><h3 class="news-headline">호르무즈 긴장 계속</h3><div class="news-body"><p>이란은 호르무즈 해협에서 유조선들이 기뢰에 걸려 불탔다고 주장했어요. 독립적으로 확인되진 않았어요. 해협 통행은 전쟁 전보다 약 75% 적어요.</p><p>트럼프 대통령은 공습이 임박하진 않다고 했고, 이란은 3일 주변국 외무장관 회의를 열 예정이에요.</p></div><div class="news-conclusion">유가가 다시 튈 수 있는 구간이에요. 일요일 회의 결과를 월요일 개장 전에 확인하세요.</div><div class="news-sources">📰 <a href="https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199" target="_blank" rel="noopener">Gulf News</a> · <a href="https://www.middleeastmonitor.com/20270101-iran-says-2-oil-tankers-caught-fire-after-striking-naval-mine-in-strait-of-hormuz/" target="_blank" rel="noopener">Middle East Monitor</a></div></div>
+<div class="news-card"><div class="news-meta"><span class="news-rank">05</span><span class="news-cat">₿ 디지털자산·신기술</span><span class="news-time">🕒 1/2 (토) 06:55 KST</span></div><h3 class="news-headline">코인 과세는 2029년으로</h3><div class="news-body"><p>원래 올해 1월 시작하려던 코인 소득 과세가 2029년으로 2년 밀렸어요. 국회가 작년 12월 2일 통과시켰어요. 거래소의 자료 제출 의무는 올해부터예요.</p><p>비트코인은 약 $47,700로 하루 새 3.4% 내렸고, 성탄절(약 $50,300)보다 5% 낮아요.</p></div><div class="news-conclusion">세금 걱정은 미뤄졌지만 시장 심리는 아직 극단적 공포예요. 무리한 추가 매수는 피하세요.</div><div class="news-sources">📰 <a href="https://www.ytn.co.kr/_ln/0101_202612022202306409" target="_blank" rel="noopener">YTN</a> · <a href="https://www.coingecko.com/en/coins/bitcoin" target="_blank" rel="noopener">CoinGecko</a> · <a href="https://coinmarketcap.com/currencies/bitcoin/" target="_blank" rel="noopener">CoinMarketCap</a></div></div>
+</div>
+</section>
+<section id="markets">
+<div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">📈 시장별 스냅샷</h2><span class="sec-sub">Markets · 수치만</span></div>
+<div class="markets">
+<div class="market-card us"><div class="market-head"><span class="market-flag">🇺🇸</span><span class="market-title">미국 시장</span><span class="market-time">12/31 (목) 마감</span></div><table class="mkt-table"><thead><tr><th>지수</th><th>종가</th><th>일간</th><th>주간</th></tr></thead><tbody><tr><td class="mkt-name">S&amp;P 500</td><td class="mkt-val">7,265.61</td><td class="mkt-chg" style="color:var(--bear)">-0.90%</td><td class="mkt-chg" style="color:var(--bear)">-2.2%</td></tr><tr><td class="mkt-name">나스닥</td><td class="mkt-val">24,493.17</td><td class="mkt-chg" style="color:var(--bear)">-0.96%</td><td class="mkt-chg" style="color:var(--bear)">-2.8%</td></tr><tr><td class="mkt-name">다우</td><td class="mkt-val">49,520.78</td><td class="mkt-chg" style="color:var(--bear)">-0.88%</td><td class="mkt-chg" style="color:var(--bear)">-2.0%</td></tr><tr><td class="mkt-name">러셀 2000</td><td class="mkt-val">2,621.44</td><td class="mkt-chg" style="color:var(--bear)">-0.90%</td><td class="mkt-chg" style="color:var(--bear)">-3.0%</td></tr></tbody></table><div class="mkt-comment">연말 한 주는 3대 지수 모두 하락, 연간은 모두 상승.</div></div>
+<div class="market-card kr"><div class="market-head"><span class="market-flag">🇰🇷</span><span class="market-title">한국 시장</span><span class="market-time">12/30 (수) 마지막 거래</span></div><table class="mkt-table"><thead><tr><th>지수/종목</th><th>종가</th><th>일간</th><th>주간</th></tr></thead><tbody><tr><td class="mkt-name">코스피</td><td class="mkt-val">5,177.80</td><td class="mkt-chg" style="color:var(--bear)">-1.16%</td><td class="mkt-chg" style="color:var(--bear)">-1.3%</td></tr><tr><td class="mkt-name">코스닥</td><td class="mkt-val">779.11</td><td class="mkt-chg" style="color:var(--bull)">+2.27%</td><td class="mkt-chg" style="color:var(--bull)">+5.7%</td></tr><tr><td class="mkt-name">삼성전자</td><td class="mkt-val">176,100</td><td class="mkt-chg" style="color:var(--bear)">-2.76%</td><td class="mkt-chg" style="color:var(--bear)">-4.1%</td></tr><tr><td class="mkt-name">SK하이닉스</td><td class="mkt-val">1,124,000</td><td class="mkt-chg" style="color:var(--bear)">-2.85%</td><td class="mkt-chg" style="color:var(--bear)">-4.6%</td></tr><tr><td class="mkt-name">USD/KRW</td><td class="mkt-val">1,333.0원</td><td class="mkt-chg" style="color:var(--bull)">+2.7원</td><td class="mkt-chg" style="color:var(--bear)">-2.4원</td></tr></tbody></table><div class="mkt-flow">수급 (12/30 코스피) — 개인 +1조1,400억 · 외국인 약 -2,450억 · 기관 약 -9,200억</div><div class="mkt-comment">연간 코스피 +22.9%, 코스닥 -15.8%. 새해 첫 장은 1/4 오전 10시.</div></div>
+<div class="market-card crypto"><div class="market-head"><span class="market-flag">₿</span><span class="market-title">디지털 자산</span><span class="market-time">1/2 (토) 06:55 KST</span></div><table class="mkt-table"><thead><tr><th>자산</th><th>현재가</th><th>변동(24h)</th></tr></thead><tbody><tr><td class="mkt-name">BTC</td><td class="mkt-val">약 $47,700</td><td class="mkt-chg" style="color:var(--bear)">-3.4%</td></tr><tr><td class="mkt-name">ETH</td><td class="mkt-val">약 $1,567</td><td class="mkt-chg" style="color:var(--bear)">-1.7%</td></tr><tr><td class="mkt-name">XRP</td><td class="mkt-val">약 $0.74</td><td class="mkt-chg" style="color:var(--bear)">-0.5%</td></tr><tr><td class="mkt-name">SOL</td><td class="mkt-val">약 $59</td><td class="mkt-chg" style="color:var(--bear)">-1.0%</td></tr><tr><td class="mkt-name">공포·탐욕</td><td class="mkt-val">19</td><td class="mkt-chg" style="color:inherit">―</td></tr><tr><td class="mkt-name">BTC 비중</td><td class="mkt-val">53.7%</td><td class="mkt-chg" style="color:inherit">―</td></tr></tbody></table><div class="mkt-flow">자금 — 비트코인 현물 ETF 2026년 순유출 약 73억 달러 (12/30까지)</div><div class="mkt-comment">주요 코인 동반 약세.</div></div>
+</div>
+</section>
+<section id="headlines">
+<div class="sec-head"><span class="sec-num">07</span><h2 class="sec-title">📰 헤드라인 더보기</h2><span class="sec-sub">More Headlines</span></div>
+<div class="filter-bar"><span class="filter-chip">전체 8</span><span class="filter-chip">🇰🇷 2</span><span class="filter-chip">💼 2</span><span class="filter-chip">🌍 1</span><span class="filter-chip">₿ 1</span><span class="filter-chip">💰 2</span></div>
+<div class="headline-list">
+<div class="h-item"><div class="h-title">🇰🇷 4대 그룹 새해 화두는 AI</div><div class="h-desc">SK는 AI 회사 전환, 현대차는 피지컬 AI(로봇 등 움직이는 AI)가 화두로 꼽혀요. LG는 외부 협력을 강조했어요.</div><div class="h-meta">🕒 1/1 · <a href="https://newsis.com/view/NISX20261231_0003931684" target="_blank" rel="noopener">뉴시스 신년 전망</a></div></div>
+<div class="h-item"><div class="h-title">🇰🇷 삼성전자 8일 잠정실적</div><div class="h-desc">4분기 영업이익 예상은 약 126조 원이에요. 일부 증권사는 최근 전망을 낮췄어요.</div><div class="h-meta">🕒 12/31 · <a href="https://www.heraldk.com/article/2026123115010845486" target="_blank" rel="noopener">헤럴드경제</a></div></div>
+<div class="h-item"><div class="h-title">💼 xAI, 그록5 베타 공개</div><div class="h-desc">코딩·업무용 새 모델이에요. 입력 100만 토큰당 2달러, 출력 6달러로 안내됐고 아직 제한 공개예요.</div><div class="h-meta">🕒 12/31 · <a href="https://www.datacamp.com/blog/grok-5" target="_blank" rel="noopener">DataCamp</a>, <a href="https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/" target="_blank" rel="noopener">MLQ</a></div></div>
+<div class="h-item"><div class="h-title">💼 AI칩 수출통제법 법제화 수순</div><div class="h-desc">트럼프 대통령은 서명도 거부권도 행사하지 않겠다고 했어요. 1월 1일 전후 자동으로 법이 되는 일정인데, 발효 공식 확인은 더 필요해요.</div><div class="h-meta">🕒 12/30 · <a href="https://www.tradelawcounsel.com/insights-news/2026/12/30/export-controls-modernization-act-to-become-law-without-presidential-signature" target="_blank" rel="noopener">Trade Law Counsel</a></div></div>
+<div class="h-item"><div class="h-title">🌍 러우, 포로 350명씩 교환</div><div class="h-desc">새해 휴전 속에 교환이 이뤄졌지만 서로 휴전 위반을 주장하며 교전은 이어졌어요.</div><div class="h-meta">🕒 12/31 · <a href="https://www.rte.ie/news/ukraine/2026/1231/1604397-russia-ukraine-ceasefire/" target="_blank" rel="noopener">RTE</a></div></div>
+<div class="h-item"><div class="h-title">₿ 美, 이란 연계 코인 압수</div><div class="h-desc">미 중부사령부는 작년 이란과 연결된 가상자산 약 4억7,500만 달러를 압수했다고 밝혔어요. 제재 감시가 코인으로 넓어졌어요.</div><div class="h-meta">🕒 12/31 · <a href="https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199" target="_blank" rel="noopener">Gulf News</a></div></div>
+<div class="h-item"><div class="h-title">💰 일부 프리랜서 원천징수 인하</div><div class="h-desc">강사·배달 기사 등 일부 사업소득의 원천징수율이 3.3%에서 2.2%로 낮아졌어요. 외주비 지급 전에 대상인지 확인하세요.</div><div class="h-meta">🕒 1/1 · <a href="https://www.moneynlaw.co.kr/news/articleView.html?idxno=4377" target="_blank" rel="noopener">머니앤로</a>, <a href="https://kbthink.com/investment/issues/2027-policy-changes.html" target="_blank" rel="noopener">KB의 생각</a></div></div>
+<div class="h-item"><div class="h-title">💰 원·달러 1,330원 안팎</div><div class="h-desc">서울 시장이 쉬는 동안 역외 호가는 약 1,330원이에요. 큰 움직임 없이 월요일 개장을 기다리고 있어요.</div><div class="h-meta">🕒 1/2 06:17 · <a href="https://alphasquare.co.kr/home/stock-summary?code=USD%2FKRW" target="_blank" rel="noopener">알파스퀘어</a></div></div>
+</div>
+</section>
+<section id="realestate">
+<div class="sec-head"><span class="sec-num">08</span><h2 class="sec-title">🏠 부동산·생활경제</h2><span class="sec-sub">Real Estate</span></div>
+<div class="re-snapshot"><strong>부동산 한눈에</strong> (한국부동산원 12/28 기준) 서울 아파트 매매 <strong>-0.08%</strong> (5주 연속 하락) · 전세 <strong>0.00%</strong> · 송파 -0.58% · 강남 -0.28% · 노원 +0.11% · <a href="https://m.inews24.com/view/9993964" target="_blank" rel="noopener">아이뉴스24</a></div>
+<div class="re-grid">
+<div class="re-card"><div class="re-title">1️⃣ 올해 집값 전망, 하락이 소폭 우세</div><div class="re-body"><p>전문가 100명 중 41명은 서울 아파트값 하락, 37명은 상승을 예상했어요. 전셋값은 93명이 오른다고 봤어요. 매매는 눈치 보기, 전세는 부담 증가를 대비할 때예요.</p></div><div class="re-sources">📰 <a href="https://www.hankyung.com/article/2027010152621" target="_blank" rel="noopener">한국경제</a> · <a href="https://m.inews24.com/view/9993964" target="_blank" rel="noopener">아이뉴스24</a></div></div>
+<div class="re-card"><div class="re-title">2️⃣ 월세 세액공제 한도 확대</div><div class="re-body"><p>월세 세액공제(낸 월세의 일부를 세금에서 빼 주는 제도) 대상 한도가 연 1,000만 원에서 1,400만 원으로 늘었어요. 올해 1월 1일 이후 낸 월세부터예요. 직원 복지 안내에 넣어 두면 좋아요.</p></div><div class="re-sources">📰 <a href="https://kbthink.com/investment/issues/2027-policy-changes.html" target="_blank" rel="noopener">KB의 생각</a> · <a href="https://www.moneynlaw.co.kr/news/articleView.html?idxno=4377" target="_blank" rel="noopener">머니앤로</a></div></div>
+</div>
+</section>
+<section id="analyst">
+<div class="sec-head"><span class="sec-num">09</span><h2 class="sec-title">🧠 애널리스트 시각</h2><span class="sec-sub">Analyst View</span></div>
+<div class="analyst-box"><div class="analyst-tag">[이번 주 종합]</div><div class="analyst-body"><p>한국은 기록적인 수출 성적을 들고 새해를 시작하지만, 시장은 지난 성적보다 앞으로의 속도를 따져요. 월요일엔 쉬는 동안 쌓인 미국 증시 하락과 유가 급등이 한꺼번에 반영돼요. 좋은 수출과 나쁜 대외 변수의 힘겨루기예요. 주 후반 삼성전자 실적과 미국 고용이 방향을 정할 거예요.</p></div></div>
+<div class="scenarios">
+<div class="sc-card main"><div class="sc-prob">📈 메인 시나리오 · 60%</div><div class="sc-title">실적 기대로 버티기</div><div class="sc-body">중동 확전이 없고 삼성 실적이 예상에 가까우면 코스피 5,050~5,300, S&amp;P 7,200~7,350</div></div>
+<div class="sc-card alt"><div class="sc-prob">📉 리스크 시나리오 · 40%</div><div class="sc-title">금리·유가 이중 압박</div><div class="sc-body">호르무즈 충돌이 커지거나 고용이 과열이면 코스피 5,050 하회, S&amp;P 7,200 이탈</div></div>
+</div>
+<div class="action-box"><div class="action-title">💻 IT·게임 사업자 액션</div><ul class="action-list"><li>1월 급여 설정에서 최저임금과 국민연금 요율을 확인하세요.</li><li>AI API 비용을 비교 중이라면 새 모델 가격표를 참고하되, 베타 조건은 따로 확인하세요.</li></ul></div>
+</section>
+<section id="calendar">
+<div class="sec-head"><span class="sec-num">10</span><h2 class="sec-title">📅 다음 주 꼭 봐야 할 일정</h2><span class="sec-sub">Key Events · 1/3 ~ 1/9</span></div>
+<div class="cal-grid">
+<div class="cal-item warn"><div class="cal-date">1/3(일) ⚠️</div><div><div class="cal-event">이란 주최 외무장관 회의</div><div class="cal-desc">이란·파키스탄·튀르키예·사우디 등이 참여할 예정이에요. <a href="https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199" target="_blank" rel="noopener">Gulf News</a></div></div></div>
+<div class="cal-item info"><div class="cal-date">1/4(월) 10:00</div><div><div class="cal-event">韓 새해 첫 거래일</div><div class="cal-desc">평소보다 1시간 늦게 열려요. <a href="https://biz.heraldcorp.com/article/10984422" target="_blank" rel="noopener">헤럴드경제</a></div></div></div>
+<div class="cal-item info"><div class="cal-date">1/6(수) 00:00</div><div><div class="cal-event">美 12월 ISM 제조업지수</div><div class="cal-desc">시장 예상은 55 안팎이에요. 50 위면 확장이에요. <a href="https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027" target="_blank" rel="noopener">Admiral Markets</a> · <a href="https://www.schaeffersresearch.com/content/news/2026/12/31/the-week-ahead-december-jobs-report-kicks-off-2027" target="_blank" rel="noopener">Schaeffer’s</a></div></div></div>
+<div class="cal-item info"><div class="cal-date">1/6(수)~9(토)</div><div><div class="cal-event">CES 2027 (라스베이거스)</div><div class="cal-desc">AI·로봇·반도체 신제품이 나와요. <a href="https://www.ces.tech/" target="_blank" rel="noopener">CES</a></div></div></div>
+<div class="cal-item warn"><div class="cal-date">1/8(금) ⚠️</div><div><div class="cal-event">삼성전자 4분기 잠정실적</div><div class="cal-desc">반도체 이익 흐름을 가늠하는 첫 숫자예요. <a href="https://www.heraldk.com/article/2026123115010845486" target="_blank" rel="noopener">헤럴드경제</a></div></div></div>
+<div class="cal-item warn"><div class="cal-date">1/8(금) 22:30 ⚠️</div><div><div class="cal-event">美 12월 고용보고서</div><div class="cal-desc">예상은 일자리 +7만, 실업률 4.1%예요. <a href="https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027" target="_blank" rel="noopener">Admiral Markets</a></div></div></div>
+</div>
+<div class="disclaimer">⚠️ 본 브리핑은 정보 제공 목적이며 투자 권유가 아닙니다. 모든 투자 판단의 책임은 본인에게 있습니다. 데이터 기준: 미국 지수·10Y·DXY·금·VIX·WTI는 12/31(목), 한국 지수·환율은 12/30(수) 기준이에요. 주간 변동은 12/24 종가와 비교했어요. 금은 COMEX 2월물 기준으로 매체에 따라 값이 다를 수 있어요. 코인은 1/2 06:55 KST CoinGecko 값이며 CoinMarketCap과 대체로 일치해요(공포·탐욕은 1/1 발표치). 수출 통계는 통관 기준 잠정치예요. 이란 관련 피해 주장은 독립적으로 확인되지 않았어요.</div>
+</section>
+
+</main>
+
+<script>
+  // 페이지 로드 즉시 저장된 테마 적용 (깜빡임 방지)
+  (function() {
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+  })();
+
+  // DOM 로드 후 토글 버튼 연결
+  document.addEventListener('DOMContentLoaded', () => {
+    const themeToggle = document.getElementById('themeToggle');
+    if (!themeToggle) return;
+    const currentTheme = localStorage.getItem('theme') || 'dark';
+    themeToggle.textContent = currentTheme === 'dark' ? '☀️' : '🌙';
+    themeToggle.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      themeToggle.textContent = next === 'dark' ? '☀️' : '🌙';
+    });
+  });
+</script>
+
+</body>
+</html>
